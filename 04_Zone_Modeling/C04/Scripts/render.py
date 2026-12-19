@@ -7,7 +7,10 @@ name,scale,samples,prefix,*ids=sys.argv[sys.argv.index('--')+1:]
 path=p/(name+'.blend') if name!='root' else p.parents[1]/'真实校园建筑项目.blend'
 bpy.ops.wm.open_mainfile(filepath=str(path),use_scripts=False)
 s=bpy.context.scene
-if name=='Backup/T05_v02':
+if prefix=='D':
+ cams=bpy.data.collections.get('C04 · 联检')
+ exec((p/'Scripts/views.py').read_text('utf8'))
+elif name=='Backup/T05_v02':
  cams=bpy.data.collections.new('C04 · 联检');s.collection.children['10_VIEWS · 审查机位'].children.link(cams)
  exec((p/'Scripts/views.py').read_text('utf8'))
 s.render.resolution_percentage=int(scale)
@@ -71,7 +74,7 @@ for i in map(int,ids):
     if ob.type=='MESH' and ob.get('版本'):
         ob.hide_render=bool(camera['隔离'] and (ob.get('区域')!='C04' or (camera['桥号'] and not ob.name.startswith('C04_B%02d_'%camera['桥号']))))
  if int(samples):
-    s.view_settings.exposure={2:.42,3:.24,4:.42,12:.75,17:.55,20:.72,34:.58,18:.55,5:.26}.get(i,-.09)
+    s.view_settings.exposure={2:.42,3:.24,4:.42,12:.75,17:1.05,10:.72,1:.41,20:.04,34:.58,18:.55,5:.26}.get(i,-.09)
     sun.rotation_euler=Vector((-.64,.93,-1.49) if i in (6,8,9,10,11,14,16,20,32,33) else (.55,.95,-1.31) if i not in (3,4,12,15,18,34) else (-.46,1.,-1.74)).to_track_quat('-Z','Y').to_euler()
     bg.inputs[0].default_value=(.619,.769,1.,1.)
     bg.inputs[1].default_value=.84

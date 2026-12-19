@@ -1,14 +1,24 @@
 # 学校建筑现实化项目进度
 
-更新于 2026-12-19。**第四阶段已确认 3 / 32 区。T06、T01 v03、T05 v02 已获确认。当前仅做第 04 区 C04 看台跨路平台。**
+更新于 2026-12-19。第四阶段已确认 T06、T01 v03、T05 v02 和 C04 v01。用户指定 T04 → T03 → T02，各自保存并检查。已保存 [T04 独立版](04_Zone_Modeling/T04/Project_Building_Zone_T04_v01.blend)，当前[根工程](真实校园建筑项目.blend)为 T04 v01，预览与报告继续核对，见 [开工备份](04_Zone_Modeling/T04/Backup/C04_v01.blend)。
 
-已从根工程重开，核对区域边界、原参照和三张实景。开工基准为 [T05 v02 备份](04_Zone_Modeling/C04/Backup/T05_v02.blend)，[原进度](04_Zone_Modeling/C04/Backup/T05_Project_Status.md)与[初测](04_Zone_Modeling/C04/Evidence/before.json)已保留。两直一孔三处桥面归 C04，T05 短梯、F01 看台、G02 道路均不修改。下列为接续基准。
+## C04 交接归档
 
-## 当前工程与交接
+[C04 交接备份](04_Zone_Modeling/T04/Backup/C04_v01.blend)与 [C04 v01 独立检查点](04_Zone_Modeling/C04/Project_Building_Zone_C04_v01.blend) 的 SHA-256 同为 `2cc497c6ede8aad9788ce6e026680dd66b9f7193ccb16f3ba5a1c5a0abe0f554`。已分别重开，构件清单和测线相同，C04 单区复渲像素一致。默认相机 08 从看台侧看中桥，02 从下方看环梁，03 沿路向北，07 俯视内环。可用「C04 · 单区检查」隔离。下一次以此版、[分区装配增量](04_Zone_Modeling/C04/Evidence/parts.json)和[控制坐标](04_Zone_Modeling/C04/Evidence/layout.json)接续。
 
-[校园根工程](真实校园建筑项目.blend)与 [T05 v02 独立检查点](04_Zone_Modeling/T05/Project_Building_Zone_T05_v02.blend) 的 SHA-256 同为 `43019fcba34d50ee7b418e7c6132f1280352835db77f0a838e55a3af3d3a6190`。已分别重开，构件清单、测点及默认机位复渲像素一致。默认相机 47 为二翼二层开放梯口，54 看西南侧屋顶，55 看操场侧折檐。可用「T05 · 单区检查」隔离。下一次工作以此版和 [T05 修订后的几何清单](04_Zone_Modeling/T05/Evidence/V02/parts.json)接续。
+## 第四阶段第 04 区　C04 看台跨路平台 v01 已确认
 
-## 第四阶段第 03 区　T05 教学东侧通廊 v02
+- [区域报告](04_Zone_Modeling/C04/C04_Progress_Report.md) · [分区总览](04_Zone_Modeling/C04/Evidence/分区总览.jpg) · [实景对照](04_Zone_Modeling/C04/Evidence/实景对照.jpg) · [阶段对读](04_Zone_Modeling/C04/Evidence/阶段对读.jpg) · [平剖与净空](04_Zone_Modeling/C04/Evidence/平剖与净空.jpg) · [桥头线框](04_Zone_Modeling/C04/Evidence/桥头线框.png) · [35 图索引](04_Zone_Modeling/C04/Evidence/审阅索引.jpg)
+- [构件清单](04_Zone_Modeling/C04/Evidence/root.csv) · [根工程测点](04_Zone_Modeling/C04/Evidence/root.json) · [旧区回测](04_Zone_Modeling/C04/Evidence/regression.json) · [交付检查](04_Zone_Modeling/C04/Evidence/checks.json) · [开工初测](04_Zone_Modeling/C04/Evidence/before.json)
+
+1. 两座直桥及一座中孔桥在 X = 27.01–35.04 m 间接通 T05 短梯上口和 F01 看台。桥面 +5.65 m，最低车道梁底 +4.85 m，RA2 栏顶 +6.95 m。完成梁板、桥端缝、柱座、环梁、弧玻璃、白色桥边实板、石材分格、排水和板底照明构造。
+2. 保留 4 个原构件，撤换 3 块控制板。现有 397 个网格对象、156 份网格、35 台审查相机。补西侧支承、加宽直栏承接条并复核挑台柱两侧。8,517 项测线通过，2,133 个连通实体未检出失联或非正体积。2,164 对候选截面抽样未见超限交叠。
+3. 区外 8,221 个对象指纹及三份 MC 源文件未变。复测主体 67 项、T06 的 219 项、T01 的 634 项及西梯专项 1,515 项、T05 的 9,231 项。全景默认机位少量像素亮度波动落在原 T05 临路墙，复核见区域报告。
+4. 玻璃分片、支点、梁截面、铺装和排水细节为推定。试光材质未写入工作工程。相邻看台与路面仍待其对应分区处理。用户已确认 C04 v01。
+
+## 第四阶段第 03 区归档　T05 教学东侧通廊 v02 已确认
+
+[T05 v02 检查点](04_Zone_Modeling/T05/Project_Building_Zone_T05_v02.blend)与 [C04 开工前备份](04_Zone_Modeling/C04/Backup/T05_v02.blend)的 SHA-256 同为 `43019fcba34d50ee7b418e7c6132f1280352835db77f0a838e55a3af3d3a6190`。保留 [T05 交接进度](04_Zone_Modeling/C04/Backup/T05_Project_Status.md)和 [T05 v02 装配清单](04_Zone_Modeling/T05/Evidence/V02/parts.json)。下列记录为 T05 交接时状态。
 
 - [修订报告](04_Zone_Modeling/T05/T05_Progress_Report_v02.md) · [本次修订](04_Zone_Modeling/T05/Evidence/V02/本次修订.jpg) · [入口对照](04_Zone_Modeling/T05/Evidence/V02/入口对照.jpg) · [航拍对照](04_Zone_Modeling/T05/Evidence/V02/航拍对照.jpg) · [屋面前后](04_Zone_Modeling/T05/Evidence/V02/屋面前后.jpg) · [屋面测线](04_Zone_Modeling/T05/Evidence/V02/屋面测线.jpg) · [39 图索引](04_Zone_Modeling/T05/Evidence/V02/审阅索引.jpg)
 - [构件清单](04_Zone_Modeling/T05/Evidence/V02/root.csv) · [根工程测点](04_Zone_Modeling/T05/Evidence/V02/root.json) · [旧区回测](04_Zone_Modeling/T05/Evidence/V02/regression.json) · [交付检查](04_Zone_Modeling/T05/Evidence/V02/checks.json) · [设计表](02_Architecture_Bible/Building_Design_Table.md)
@@ -55,13 +65,13 @@
 
 |组团|顺序|先后理由|
 |---|---|---|
-|教学与运动接口|T06 已确认 → T01 已确认 → T05 v02 已确认 → **C04** → F01 → T02 → T03 → T04 → T07|从东廊三处接口接桥，再核看台和其余各翼，最后核三院|
+|教学与运动接口|T06 已确认 → T01 已确认 → T05 v02 已确认 → C04 v01 已确认 → T04 → T03 → T02 → F01 → T07|从东廊三处接口接桥，再核看台和其余各翼，最后核三院|
 |前庭及公共建筑|G01 → L01 → L02 → G02|先核对景与两馆高差，再定前庭|
 |南翼|S04 → S01 → S02 → S03 → S05 → H01|以折廊和车道为基准，再依次接翼楼、塔体和场馆|
 |生活与低廊|R01 → C02 → D01 → D02 → D04 → D03 → D05 → C03 → C01 → C05|先核餐厅和样栋，再处理短翼、楼群及低廊|
 |室外运动|F02 → F03 → F04|以看台及既有建筑边界核对运动场地|
 
-用户确认 T05 后，建议只做 **C04 跨路平台**。复核两座直桥和带椭圆开孔的中桥，沿用 T05 三处短梯和平台止线，处理桥端接缝、外缘与孔内 RA2 防护、弧边和排水。保持桥面 +5.65 m 和桥下车道净空 4.85 m。T05 与 F01 作为对位参照，后续排序尚未执行。
+按用户本轮指定顺序先做三栋教学翼。待三翼确认后，建议只做 **F01 看台及附房**。沿 X = 35.04 m 及 +5.65 m 接续三处平台，处理桥头以外的防护、看台座席、背侧附房、场边梯及折棚桁架。路肩柱基距车道边线最近 85 mm，须复核饰面、门前踏步和支点。C04 边梁、端缝、桥侧防护以及 T05 短梯保持单一归属。F01 尚未开始。
 
 ---
 
@@ -120,4 +130,3 @@
 世界坐标不变，+Z 向上，道路 Z = −42。米制比例、地理北向、南侧功能分配、报告厅准确归属、真实棚顶和设备层待核。用地面积反算仅作量级检查，未应用缩放。按方块版来自较新 Blender 文件版本，5.0.1 打开有兼容警告。
 
 经用户确认后，建议优先校准水平与垂直比例，复核关键连接和照片缺口。下一阶段尚未执行，未生成正式建筑或设计规范。
-

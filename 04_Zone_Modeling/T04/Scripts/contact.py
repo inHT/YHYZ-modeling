@@ -1,0 +1,21 @@
+"""按上阶段的实体分段复核，叠加实际装配清单，缩小检查阈值。"""
+import json,sys
+from pathlib import Path
+q=sys.argv[1];where=Path(__file__).resolve().parents[2]/q
+savename=sys.argv[2]
+data=json.loads((where/'Evidence/parts.json').read_text('utf8'))
+prev=where.parents[1]/'03_Main_Structure'
+src=json.loads((prev/'Evidence/geometry.json').read_text('utf8'))
+west=json.loads((where.parent/'T06/Evidence/parts3.json').read_text('utf8'))
+w1=json.loads((where.parent/'T01/Evidence/V03/parts6.json').read_text('utf8'))
+east=json.loads((where.parent/'T05/Evidence/V02/parts.json').read_text('utf8'))
+changes=[west,w1,east]+[json.loads((where.parent/zone/'Evidence/parts.json').read_text('utf8')) for zone in ['C04','T04','T03','T02'][:6-int(q[1:])]]
+omit={n for g in changes for n in g['remove']}
+parts=[v for v in src if '_'.join([v[0],v[1],v[3]]) not in omit]+[v for g in changes for v in g['parts']]
+script=(prev/'Scripts/overlap.py').read_text('utf8').replace("json.loads((p/'geometry.json').read_text('utf8'))","parts").replace("p/'overlap.json'","p/(savename+'.json')").replace(">.001,axis=1)",">.000001,axis=1)").replace("area>.00015","area>.000001").replace(".49321,.06173,.93827",".49321,.03471,.96529,.24433,.74129")
+script=script.replace("for i,j in zip(a[ok],b[ok]):","for i,j in zip(a[ok],b[ok]):\n    if not (names[i].startswith(qzone+'_') or names[j].startswith(qzone+'_')):continue")
+script=script.replace("p=Path(__file__).resolve().parents[1]/'Evidence'","p=where/'Evidence'")
+qzone=q
+exec(script)
+print('涉及本区候选对',sum(1 for u,v in zip(a[ok],b[ok]) if names[u].startswith(qzone+'_') or names[v].startswith(qzone+'_')))
+(e_file:=where/'Evidence'/(savename+'_统计.json')).write_text(json.dumps({'对数':sum(1 for u,v in zip(a[ok],b[ok]) if names[u].startswith(qzone+'_') or names[v].startswith(qzone+'_')),'交叠':len(errors)}),'utf8')

@@ -12,7 +12,7 @@ east=json.loads((where.parent/'T05/Evidence/V02/parts.json').read_text('utf8'))
 changes=[west,w1,east,data]
 omit={n for g in changes for n in g['remove']}
 parts=[v for v in src if '_'.join([v[0],v[1],v[3]]) not in omit]+[v for g in changes for v in g['parts']]
-script=(prev/'Scripts/overlap.py').read_text('utf8').replace("json.loads((p/'geometry.json').read_text('utf8'))","parts").replace("p/'overlap.json'","p/(savename+'.json')").replace(">.001,axis=1)",">.00015,axis=1)").replace(">.00015",">.000001").replace(".49321,.06173,.93827",".49321,.03471,.96529,.24433,.74129")
+script=(prev/'Scripts/overlap.py').read_text('utf8').replace("json.loads((p/'geometry.json').read_text('utf8'))","parts").replace("p/'overlap.json'","p/(savename+'.json')").replace(">.001,axis=1)",">.000001,axis=1)").replace("area>.00015","area>.000001").replace(".49321,.06173,.93827",".49321,.03471,.96529,.24433,.74129")
 script=script.replace("for i,j in zip(a[ok],b[ok]):","for i,j in zip(a[ok],b[ok]):\n    if not (names[i].startswith('C04_') or names[j].startswith('C04_')):continue")
 script=script.replace("p=Path(__file__).resolve().parents[1]/'Evidence'","p=where/'Evidence'")
 exec(script)
