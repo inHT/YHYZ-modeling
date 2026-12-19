@@ -1,0 +1,41 @@
+{
+  "根": {
+    "file": "真实校园建筑项目.blend",
+    "objects": 3,
+    "units": "METRIC",
+    "unitScale": 1.0,
+    "camera": "Camera",
+    "items": [
+      "Cube",
+      "Light",
+      "Camera"
+    ]
+  },
+  "A": {
+    "file": "MC地图（共享图集分块）.blend",
+    "objects": 1129,
+    "units": "METRIC",
+    "unitScale": 1.0,
+    "camera": "Camera",
+    "blocks": 133,
+    "faces": 5039828,
+    "geometry": "70b694baeb46c624dece0f28493c4327c15bddb1d997f2cd58c8002c26464c0d"
+  },
+  "调查": {
+    "file": "Campus_Survey.blend",
+    "objects": 149,
+    "units": "METRIC",
+    "unitScale": 1.0,
+    "camera": "01_等轴测",
+    "blocks": 133,
+    "faces": 5039828,
+    "geometry": "70b694baeb46c624dece0f28493c4327c15bddb1d997f2cd58c8002c26464c0d"
+  },
+  "B": {
+    "file": "MC地图（每种方块一个物体和材质）.blend",
+    "objects": 498,
+    "units": "METRIC",
+    "unitScale": 1.0,
+    "camera": "Camera"
+  }
+}

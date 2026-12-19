@@ -1,0 +1,19 @@
+{
+  "file": "真实校园建筑项目.blend",
+  "version": "5.0.1",
+  "sha256": "b2374994eac84dce30c039df937e224dc0d56d74c737b0a63724afa5ec0f0ef4",
+  "scene": "02 · 余杭一中设计定位",
+  "objects": 74,
+  "ref_instances": 1,
+  "geometry": "70b694baeb46c624dece0f28493c4327c15bddb1d997f2cd58c8002c26464c0d",
+  "blocks": 133,
+  "faces": 5039828,
+  "zones": 32,
+  "controls": 37,
+  "docs": 4,
+  "missing": [],
+  "external_libs": 0,
+  "camera": "02 · 原始结构比例参照",
+  "render": "06_比例参照.png",
+  "render_sha256": "72c869edc345a0b723eb2e82ee5477695d3bca23265de6c7bfb2a5283467d6fa"
+}

@@ -1,0 +1,16 @@
+{
+  "三份原件": "匹配",
+  "预览数量": 52,
+  "candidate_reopen 对照 root_reopen": {
+    "差异像素": 0,
+    "通道平均绝对差": 0.0,
+    "最大差": 0
+  },
+  "root_reopen 对照 01_整体等轴测": {
+    "差异像素": 0,
+    "通道平均绝对差": 0.0,
+    "最大差": 0
+  },
+  "Structure_Progress_Report.md链接数": 69,
+  "Project_Status.md链接数": 44
+}

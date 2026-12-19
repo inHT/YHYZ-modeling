@@ -1,0 +1,124 @@
+{
+ "scene": "Scene",
+ "scenes": [
+  "Scene"
+ ],
+ "objects": {
+  "MESH": 1,
+  "LIGHT": 1,
+  "CAMERA": 1
+ },
+ "meshes": 1,
+ "collections": [
+  [
+   "Collection",
+   3
+  ]
+ ],
+ "unit": [
+  "METRIC",
+  1.0
+ ],
+ "materials": [
+  "Material"
+ ],
+ "images": [
+  [
+   "Linker Cloud Texture",
+   "",
+   true,
+   false
+  ],
+  [
+   "Linker End Sky Texture",
+   "",
+   true,
+   false
+  ],
+  [
+   "Linker Moon Texture",
+   "",
+   true,
+   false
+  ],
+  [
+   "Linker Rain Texture",
+   "",
+   true,
+   false
+  ],
+  [
+   "Linker Snow Texture",
+   "",
+   true,
+   false
+  ],
+  [
+   "Linker Sun Texture",
+   "",
+   true,
+   false
+  ],
+  [
+   "Render Result",
+   "",
+   false,
+   false
+  ]
+ ],
+ "engine": "BLENDER_EEVEE",
+ "rows": [
+  {
+   "name": "Cube",
+   "mesh": "Cube",
+   "v": 8,
+   "e": 12,
+   "f": 6,
+   "loops": 24,
+   "lo": [
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "hi": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "matrix": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mods": 0,
+   "mat": 1,
+   "uv": 1,
+   "hide": [
+    false,
+    false,
+    false
+   ]
+  }
+ ]
+}

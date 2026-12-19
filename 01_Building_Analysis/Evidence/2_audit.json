@@ -1,0 +1,5932 @@
+{
+ "stats": {
+  "总三角": 0,
+  "总四边": 5401264,
+  "松边": 0,
+  "单面边": 5604198,
+  "多面边": 0,
+  "双面边": 8000417,
+  "同向双面边": 0,
+  "非有限顶点": 0,
+  "松点": 0,
+  "零面积": 0,
+  "异常法向": 0,
+  "重复面附加份数": 226232,
+  "反向重叠对相邻": 226232
+ },
+ "rows": [
+  [
+   1,
+   "acacia_fence.r0_-1",
+   6024,
+   4808,
+   11240,
+   "acacia_fence",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   2,
+   "acacia_leaves.r-1_-1",
+   2732,
+   823,
+   3010,
+   "acacia_leaves",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   3,
+   "acacia_leaves.r0_-1",
+   1209,
+   368,
+   1338,
+   "acacia_leaves",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   4,
+   "azure_bluet.r-2_0",
+   32,
+   8,
+   32,
+   "azure_bluet",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   5,
+   "azure_bluet.r-1_-1",
+   544,
+   136,
+   544,
+   "azure_bluet",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   6,
+   "azure_bluet.r-1_0",
+   144,
+   36,
+   144,
+   "azure_bluet",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   7,
+   "azure_bluet.r0_-1",
+   192,
+   48,
+   192,
+   "azure_bluet",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   8,
+   "azure_bluet.r0_0",
+   128,
+   32,
+   128,
+   "azure_bluet",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   9,
+   "bamboo.r-1_-1",
+   5888,
+   4087,
+   9616,
+   "bamboo",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   10,
+   "bamboo.r0_-1",
+   60,
+   30,
+   84,
+   "bamboo",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   11,
+   "bamboo_door.r0_-1",
+   4848,
+   1772,
+   5882,
+   "bamboo_door",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   12,
+   "bamboo_trapdoor.r-1_-1",
+   24,
+   8,
+   28,
+   "bamboo_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   13,
+   "bamboo_trapdoor.r0_-1",
+   118,
+   38,
+   134,
+   "bamboo_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   14,
+   "barrel.r-1_-1",
+   47500,
+   25536,
+   71368,
+   "barrel",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   15,
+   "barrel.r-1_0",
+   46892,
+   25513,
+   70944,
+   "barrel",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   16,
+   "barrel.r0_-1",
+   189738,
+   101664,
+   285333,
+   "barrel",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   17,
+   "barrel.r0_0",
+   6056,
+   3295,
+   9158,
+   "barrel",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   18,
+   "bedrock.r-2_-2",
+   8423,
+   4553,
+   12613,
+   "bedrock",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   19,
+   "bedrock.r-2_-1",
+   148950,
+   80384,
+   222867,
+   "bedrock",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   20,
+   "bedrock.r-2_0",
+   84214,
+   44902,
+   125261,
+   "bedrock",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   21,
+   "bedrock.r-1_-2",
+   27880,
+   14848,
+   41414,
+   "bedrock",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   22,
+   "bedrock.r-1_-1.p0",
+   262144,
+   141575,
+   392258,
+   "bedrock",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   23,
+   "bedrock.r-1_-1.p1",
+   225573,
+   120571,
+   335695,
+   "bedrock",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   24,
+   "bedrock.r-1_0.p0",
+   262141,
+   140864,
+   391340,
+   "bedrock",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   25,
+   "bedrock.r-1_0.p1",
+   10398,
+   5573,
+   15484,
+   "bedrock",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   26,
+   "bedrock.r0_-2",
+   27577,
+   14848,
+   41146,
+   "bedrock",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   27,
+   "bedrock.r0_-1.p0",
+   262144,
+   140817,
+   391112,
+   "bedrock",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   28,
+   "bedrock.r0_-1.p1",
+   225380,
+   121393,
+   336752,
+   "bedrock",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   29,
+   "bedrock.r0_0.p0",
+   262144,
+   141239,
+   391788,
+   "bedrock",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   30,
+   "bedrock.r0_0.p1",
+   9715,
+   5250,
+   14543,
+   "bedrock",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   31,
+   "bedrock.r1_-2",
+   3322,
+   1740,
+   4898,
+   "bedrock",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   32,
+   "bedrock.r1_-1",
+   57368,
+   30720,
+   85440,
+   "bedrock",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   33,
+   "bedrock.r1_0",
+   32545,
+   17160,
+   48131,
+   "bedrock",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   34,
+   "birch_door.r-1_-1",
+   1493,
+   599,
+   1868,
+   "birch_door",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   35,
+   "birch_door.r-1_0",
+   5228,
+   1864,
+   6235,
+   "birch_door",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   36,
+   "birch_door.r0_-1",
+   9996,
+   3717,
+   12173,
+   "birch_door",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   37,
+   "birch_door.r0_0",
+   1636,
+   618,
+   2004,
+   "birch_door",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   38,
+   "birch_leaves.r-1_-1",
+   51977,
+   17742,
+   60420,
+   "birch_leaves",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   39,
+   "birch_leaves.r-1_0",
+   11076,
+   3626,
+   12626,
+   "birch_leaves",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   40,
+   "birch_leaves.r0_-1",
+   2031,
+   649,
+   2299,
+   "birch_leaves",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   41,
+   "birch_leaves.r0_0",
+   3096,
+   972,
+   3469,
+   "birch_leaves",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   42,
+   "birch_log.r-1_-1",
+   836,
+   764,
+   1576,
+   "birch_log",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   43,
+   "birch_log.r-1_0",
+   136,
+   124,
+   256,
+   "birch_log",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   44,
+   "birch_planks.r-1_-1",
+   853,
+   609,
+   1450,
+   "birch_planks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   45,
+   "birch_planks.r-1_0",
+   3414,
+   2353,
+   5625,
+   "birch_planks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   46,
+   "birch_planks.r0_-1",
+   4608,
+   3060,
+   7446,
+   "birch_planks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   47,
+   "birch_planks.r0_0",
+   5110,
+   3971,
+   9069,
+   "birch_planks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   48,
+   "birch_slab.r-1_-1",
+   1032,
+   817,
+   1846,
+   "birch_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   49,
+   "birch_trapdoor.r-1_-1",
+   1466,
+   463,
+   1649,
+   "birch_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   50,
+   "birch_trapdoor.r-1_0",
+   3538,
+   1100,
+   3879,
+   "birch_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   51,
+   "birch_trapdoor.r0_-1",
+   38817,
+   12917,
+   44541,
+   "birch_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   52,
+   "birch_trapdoor.r0_0",
+   1130,
+   408,
+   1325,
+   "birch_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   53,
+   "black_concrete.r-1_-1",
+   1623,
+   1073,
+   2661,
+   "black_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   54,
+   "black_concrete.r0_-1",
+   471,
+   384,
+   851,
+   "black_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   55,
+   "black_concrete.r0_0",
+   292,
+   228,
+   513,
+   "black_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   56,
+   "black_stained_glass.r-2_0",
+   517,
+   344,
+   855,
+   "black_stained_glass",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   57,
+   "black_stained_glass.r-1_-1",
+   12810,
+   9344,
+   22413,
+   "black_stained_glass",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   58,
+   "black_stained_glass.r-1_0",
+   5253,
+   3874,
+   9030,
+   "black_stained_glass",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   59,
+   "black_stained_glass.r0_0",
+   16725,
+   11772,
+   28159,
+   "black_stained_glass",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   60,
+   "black_stained_glass_pane.r-1_-1",
+   16588,
+   9728,
+   25506,
+   "black_stained_glass_pane",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   61,
+   "black_stained_glass_pane.r-1_0",
+   2402,
+   1648,
+   3965,
+   "black_stained_glass_pane",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   62,
+   "black_stained_glass_pane.r0_-1",
+   19604,
+   12178,
+   30756,
+   "black_stained_glass_pane",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   63,
+   "black_stained_glass_pane.r0_0",
+   2400,
+   1322,
+   3562,
+   "black_stained_glass_pane",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   64,
+   "blast_furnace.r0_-1",
+   3320,
+   1656,
+   4698,
+   "blast_furnace",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   65,
+   "blue_carpet.r0_0",
+   346,
+   272,
+   625,
+   "blue_carpet",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   66,
+   "blue_orchid.r-1_0",
+   32,
+   8,
+   32,
+   "blue_orchid",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   67,
+   "blue_wool.r0_0",
+   131,
+   60,
+   187,
+   "blue_wool",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   68,
+   "bookshelf.r-1_-1",
+   6451,
+   5351,
+   11712,
+   "bookshelf",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   69,
+   "bookshelf.r-1_0",
+   73,
+   50,
+   121,
+   "bookshelf",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   70,
+   "bookshelf.r0_-1",
+   1374,
+   808,
+   2088,
+   "bookshelf",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   71,
+   "bookshelf.r0_0",
+   415,
+   230,
+   610,
+   "bookshelf",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   72,
+   "brown_carpet.r-1_-1",
+   2330,
+   2070,
+   4251,
+   "brown_carpet",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   73,
+   "brown_carpet.r0_-1",
+   1032,
+   773,
+   1548,
+   "brown_carpet",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   74,
+   "brown_wool.r0_-1",
+   224,
+   112,
+   308,
+   "brown_wool",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   75,
+   "campfire.r-1_0",
+   254,
+   81,
+   287,
+   "campfire",
+   [
+    "LK 通用 · 镂空 · 自发光 · 方块光 · 动画 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 方块光 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 自发光 · 方块光 · 1fe5dbbb"
+   ]
+  ],
+  [
+   76,
+   "cauldron.r-1_-1",
+   6214,
+   2494,
+   7933,
+   "cauldron",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   77,
+   "cauldron.r-1_0",
+   4920,
+   1860,
+   6060,
+   "cauldron",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   78,
+   "cauldron.r0_-1",
+   108868,
+   41820,
+   135270,
+   "cauldron",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   79,
+   "cauldron.r0_0",
+   2220,
+   894,
+   2838,
+   "cauldron",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   80,
+   "chain.r-1_-1",
+   5424,
+   2632,
+   6820,
+   "chain",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   81,
+   "chain.r0_0",
+   67048,
+   32760,
+   83939,
+   "chain",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   82,
+   "chiseled_bookshelf.r-1_-1",
+   2380,
+   1882,
+   4238,
+   "chiseled_bookshelf",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   83,
+   "chiseled_bookshelf.r0_-1",
+   10926,
+   6361,
+   16912,
+   "chiseled_bookshelf",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   84,
+   "chiseled_copper.r0_0",
+   104,
+   69,
+   169,
+   "chiseled_copper",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   85,
+   "chiseled_quartz_block.r-1_-1",
+   230,
+   130,
+   360,
+   "chiseled_quartz_block",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   86,
+   "chiseled_quartz_block.r0_-1",
+   23,
+   10,
+   31,
+   "chiseled_quartz_block",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   87,
+   "chiseled_stone_bricks.r-1_-1",
+   212,
+   109,
+   320,
+   "chiseled_stone_bricks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   88,
+   "chiseled_stone_bricks.r-1_0",
+   112,
+   70,
+   168,
+   "chiseled_stone_bricks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   89,
+   "coarse_dirt.r-1_-1",
+   126,
+   47,
+   157,
+   "coarse_dirt",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   90,
+   "coarse_dirt.r0_-1",
+   25,
+   13,
+   37,
+   "coarse_dirt",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   91,
+   "cobbled_deepslate.r-1_-1",
+   66,
+   38,
+   102,
+   "cobbled_deepslate",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   92,
+   "cobweb.r0_-1",
+   4896,
+   1464,
+   5376,
+   "cobweb",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   93,
+   "cobweb.r0_0",
+   352,
+   88,
+   352,
+   "cobweb",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   94,
+   "command_block.r0_-1",
+   30,
+   14,
+   41,
+   "command_block",
+   [
+    "LK 通用 · 不透明 · 自发光 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 自发光 · 1fe5dbbb"
+   ]
+  ],
+  [
+   95,
+   "cornflower.r-2_0",
+   16,
+   4,
+   16,
+   "cornflower",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   96,
+   "cornflower.r-1_-1",
+   496,
+   124,
+   496,
+   "cornflower",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   97,
+   "cornflower.r-1_0",
+   176,
+   44,
+   176,
+   "cornflower",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   98,
+   "cornflower.r0_-1",
+   208,
+   52,
+   208,
+   "cornflower",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   99,
+   "cornflower.r0_0",
+   160,
+   40,
+   160,
+   "cornflower",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   100,
+   "crimson_stairs.r0_-1",
+   1647,
+   817,
+   2327,
+   "crimson_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   101,
+   "cut_copper.r0_0",
+   139,
+   88,
+   227,
+   "cut_copper",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   102,
+   "cut_sandstone.r-1_0",
+   8,
+   5,
+   12,
+   "cut_sandstone",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   103,
+   "cut_sandstone_slab.r-1_-1",
+   242,
+   153,
+   382,
+   "cut_sandstone_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   104,
+   "dandelion.r-2_0",
+   336,
+   84,
+   336,
+   "dandelion",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   105,
+   "dandelion.r-1_-1",
+   2656,
+   664,
+   2656,
+   "dandelion",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   106,
+   "dandelion.r-1_0",
+   1184,
+   296,
+   1184,
+   "dandelion",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   107,
+   "dandelion.r0_-1",
+   1760,
+   440,
+   1760,
+   "dandelion",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   108,
+   "dandelion.r0_0",
+   992,
+   248,
+   992,
+   "dandelion",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   109,
+   "dark_oak_door.r-1_-1",
+   72,
+   26,
+   87,
+   "dark_oak_door",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   110,
+   "dark_oak_door.r-1_0",
+   48,
+   18,
+   59,
+   "dark_oak_door",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   111,
+   "dark_oak_door.r0_-1",
+   440,
+   140,
+   500,
+   "dark_oak_door",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   112,
+   "dark_oak_door.r0_0",
+   88,
+   28,
+   100,
+   "dark_oak_door",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   113,
+   "dark_oak_fence.r-1_-1",
+   1336,
+   804,
+   2196,
+   "dark_oak_fence",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   114,
+   "dark_oak_fence.r-1_0",
+   360,
+   244,
+   596,
+   "dark_oak_fence",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   115,
+   "dark_oak_fence.r0_-1",
+   9040,
+   5350,
+   15136,
+   "dark_oak_fence",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   116,
+   "dark_oak_fence.r0_0",
+   1824,
+   1114,
+   3000,
+   "dark_oak_fence",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   117,
+   "dark_oak_planks.r-1_-1",
+   24,
+   16,
+   40,
+   "dark_oak_planks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   118,
+   "dark_oak_slab.r-1_-1",
+   1344,
+   960,
+   2232,
+   "dark_oak_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   119,
+   "dark_oak_stairs.r-1_-1",
+   3216,
+   1776,
+   4848,
+   "dark_oak_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   120,
+   "dark_oak_trapdoor.r-1_-1",
+   328,
+   164,
+   451,
+   "dark_oak_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   121,
+   "dark_oak_trapdoor.r-1_0",
+   112,
+   56,
+   154,
+   "dark_oak_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   122,
+   "dark_oak_trapdoor.r0_-1",
+   532,
+   196,
+   629,
+   "dark_oak_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   123,
+   "dark_oak_trapdoor.r0_0",
+   140,
+   56,
+   172,
+   "dark_oak_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   124,
+   "dark_prismarine.r0_0",
+   2985,
+   2774,
+   5755,
+   "dark_prismarine",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   125,
+   "daylight_detector.r0_-1",
+   444,
+   185,
+   592,
+   "daylight_detector",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   126,
+   "daylight_detector.r0_0",
+   528,
+   220,
+   704,
+   "daylight_detector",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   127,
+   "deepslate_brick_stairs.r-2_0",
+   102,
+   40,
+   131,
+   "deepslate_brick_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   128,
+   "deepslate_brick_stairs.r-1_0",
+   255,
+   120,
+   353,
+   "deepslate_brick_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   129,
+   "deepslate_tile_slab.r-2_0",
+   8,
+   3,
+   10,
+   "deepslate_tile_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   130,
+   "deepslate_tile_slab.r-1_-1",
+   41032,
+   25398,
+   65574,
+   "deepslate_tile_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   131,
+   "deepslate_tile_slab.r-1_0",
+   38247,
+   24007,
+   61624,
+   "deepslate_tile_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   132,
+   "deepslate_tile_slab.r0_-1",
+   58450,
+   35691,
+   93013,
+   "deepslate_tile_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   133,
+   "deepslate_tile_slab.r0_0",
+   15782,
+   9019,
+   24469,
+   "deepslate_tile_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   134,
+   "deepslate_tile_stairs.r-1_-1",
+   4067,
+   1412,
+   4846,
+   "deepslate_tile_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   135,
+   "deepslate_tile_stairs.r-1_0",
+   3001,
+   1041,
+   3584,
+   "deepslate_tile_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   136,
+   "deepslate_tile_stairs.r0_-1",
+   6569,
+   2286,
+   7800,
+   "deepslate_tile_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   137,
+   "deepslate_tile_stairs.r0_0",
+   437,
+   124,
+   468,
+   "deepslate_tile_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   138,
+   "deepslate_tiles.r-2_0",
+   152,
+   132,
+   275,
+   "deepslate_tiles",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   139,
+   "deepslate_tiles.r-1_-1",
+   6731,
+   4503,
+   11032,
+   "deepslate_tiles",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   140,
+   "deepslate_tiles.r-1_0",
+   1777,
+   1266,
+   3034,
+   "deepslate_tiles",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   141,
+   "deepslate_tiles.r0_-1",
+   3782,
+   2815,
+   6535,
+   "deepslate_tiles",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   142,
+   "deepslate_tiles.r0_0",
+   13202,
+   9476,
+   22684,
+   "deepslate_tiles",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   143,
+   "diorite.r-1_-1",
+   384,
+   288,
+   672,
+   "diorite",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   144,
+   "diorite_wall.r0_-1",
+   424,
+   293,
+   706,
+   "diorite_wall",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   145,
+   "diorite_wall.r0_0",
+   96,
+   70,
+   164,
+   "diorite_wall",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   146,
+   "dirt.r-2_0",
+   802,
+   499,
+   1264,
+   "dirt",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   147,
+   "dirt.r-1_-1",
+   27274,
+   23753,
+   50929,
+   "dirt",
+   [
+    "LK 通用 · 不透明 · 叠加1 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   148,
+   "dirt.r-1_0",
+   14009,
+   12582,
+   26537,
+   "dirt",
+   [
+    "LK 通用 · 不透明 · 叠加1 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   149,
+   "dirt.r0_-2",
+   1414,
+   1182,
+   2581,
+   "dirt",
+   [
+    "LK 通用 · 不透明 · 叠加1 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   150,
+   "dirt.r0_-1",
+   119479,
+   111801,
+   231014,
+   "dirt",
+   [
+    "LK 通用 · 不透明 · 叠加1 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   151,
+   "dirt.r0_0",
+   79600,
+   74856,
+   154388,
+   "dirt",
+   [
+    "LK 通用 · 不透明 · 叠加1 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   152,
+   "dirt.r1_-1",
+   1079,
+   962,
+   2041,
+   "dirt",
+   [
+    "LK 通用 · 不透明 · 叠加1 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   153,
+   "dirt.r1_0",
+   1079,
+   946,
+   2028,
+   "dirt",
+   [
+    "LK 通用 · 不透明 · 叠加1 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   154,
+   "dirt_path.r-1_0",
+   50,
+   24,
+   71,
+   "dirt_path",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   155,
+   "enchanting_table.r-1_-1",
+   104,
+   70,
+   164,
+   "enchanting_table",
+   [
+    "LK 通用 · 不透明 · 方块光 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 方块光 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 方块光 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 自发光 · 方块光 · 1fe5dbbb"
+   ]
+  ],
+  [
+   156,
+   "end_rod.r-1_-1",
+   43308,
+   28976,
+   66756,
+   "end_rod",
+   [
+    "LK 通用 · 镂空 · 自发光 · 方块光 · 1fe5dbbb"
+   ]
+  ],
+  [
+   157,
+   "end_rod.r-1_0",
+   46268,
+   31173,
+   71276,
+   "end_rod",
+   [
+    "LK 通用 · 镂空 · 自发光 · 方块光 · 1fe5dbbb"
+   ]
+  ],
+  [
+   158,
+   "end_rod.r0_-1",
+   71064,
+   49174,
+   110136,
+   "end_rod",
+   [
+    "LK 通用 · 镂空 · 自发光 · 方块光 · 1fe5dbbb"
+   ]
+  ],
+  [
+   159,
+   "end_rod.r0_0",
+   11768,
+   7774,
+   18040,
+   "end_rod",
+   [
+    "LK 通用 · 镂空 · 自发光 · 方块光 · 1fe5dbbb"
+   ]
+  ],
+  [
+   160,
+   "exposed_chiseled_copper.r0_0",
+   26,
+   11,
+   35,
+   "exposed_chiseled_copper",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   161,
+   "exposed_cut_copper.r0_0",
+   21,
+   8,
+   27,
+   "exposed_cut_copper",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   162,
+   "glass.r-1_-1",
+   60,
+   40,
+   98,
+   "glass",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   163,
+   "glass.r-1_0",
+   228,
+   128,
+   346,
+   "glass",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   164,
+   "glass_pane.r-1_-1",
+   25734,
+   18120,
+   43200,
+   "glass_pane",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   165,
+   "glass_pane.r-1_0",
+   24366,
+   17347,
+   41121,
+   "glass_pane",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   166,
+   "glass_pane.r0_-1",
+   15980,
+   8378,
+   23238,
+   "glass_pane",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   167,
+   "glass_pane.r0_0",
+   7886,
+   4968,
+   12586,
+   "glass_pane",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   168,
+   "grass_block.r-2_-2",
+   4800,
+   4553,
+   9350,
+   "grass_block",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   169,
+   "grass_block.r-2_-1",
+   83354,
+   80378,
+   163705,
+   "grass_block",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   170,
+   "grass_block.r-2_0",
+   40081,
+   37828,
+   77888,
+   "grass_block",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 叠加1 · 1fe5dbbb"
+   ]
+  ],
+  [
+   171,
+   "grass_block.r-1_-2",
+   15630,
+   14848,
+   30469,
+   "grass_block",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   172,
+   "grass_block.r-1_-1",
+   209501,
+   179582,
+   387350,
+   "grass_block",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 叠加1 · 1fe5dbbb"
+   ]
+  ],
+  [
+   173,
+   "grass_block.r-1_0",
+   115526,
+   106201,
+   221068,
+   "grass_block",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 叠加1 · 1fe5dbbb"
+   ]
+  ],
+  [
+   174,
+   "grass_block.r0_-2",
+   16350,
+   14679,
+   30899,
+   "grass_block",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 叠加1 · 1fe5dbbb"
+   ]
+  ],
+  [
+   175,
+   "grass_block.r0_-1",
+   171866,
+   143669,
+   312900,
+   "grass_block",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 叠加1 · 1fe5dbbb"
+   ]
+  ],
+  [
+   176,
+   "grass_block.r0_0",
+   80880,
+   67387,
+   147007,
+   "grass_block",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 叠加1 · 1fe5dbbb"
+   ]
+  ],
+  [
+   177,
+   "grass_block.r1_-2",
+   1860,
+   1740,
+   3598,
+   "grass_block",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   178,
+   "grass_block.r1_-1",
+   32352,
+   30326,
+   62594,
+   "grass_block",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 叠加1 · 1fe5dbbb"
+   ]
+  ],
+  [
+   179,
+   "grass_block.r1_0",
+   18396,
+   16981,
+   35282,
+   "grass_block",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 叠加1 · 1fe5dbbb"
+   ]
+  ],
+  [
+   180,
+   "gray_concrete.r-2_-1",
+   13,
+   6,
+   18,
+   "gray_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   181,
+   "gray_concrete.r-2_0",
+   7044,
+   5854,
+   13268,
+   "gray_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   182,
+   "gray_concrete.r-1_-1",
+   59669,
+   48043,
+   108410,
+   "gray_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   183,
+   "gray_concrete.r-1_0",
+   21063,
+   16466,
+   37845,
+   "gray_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   184,
+   "gray_concrete.r0_-1",
+   11621,
+   8288,
+   19718,
+   "gray_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   185,
+   "gray_concrete.r0_0",
+   8010,
+   6432,
+   14381,
+   "gray_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   186,
+   "gray_stained_glass.r-1_-1",
+   973,
+   726,
+   1718,
+   "gray_stained_glass",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   187,
+   "gray_stained_glass_pane.r-1_-1",
+   5127,
+   2699,
+   7491,
+   "gray_stained_glass_pane",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   188,
+   "gray_stained_glass_pane.r-1_0",
+   108,
+   38,
+   130,
+   "gray_stained_glass_pane",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   189,
+   "gray_stained_glass_pane.r0_-1",
+   32450,
+   13145,
+   41825,
+   "gray_stained_glass_pane",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   190,
+   "green_carpet.r-1_-1",
+   280,
+   204,
+   478,
+   "green_carpet",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   191,
+   "green_concrete.r-1_-1",
+   12944,
+   9125,
+   21810,
+   "green_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   192,
+   "green_concrete.r-1_0",
+   12949,
+   8841,
+   21483,
+   "green_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   193,
+   "green_concrete.r0_-1",
+   1624,
+   1058,
+   2651,
+   "green_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   194,
+   "green_concrete.r0_0",
+   1028,
+   671,
+   1684,
+   "green_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   195,
+   "heavy_weighted_pressure_plate.r0_-1",
+   12,
+   6,
+   16,
+   "heavy_weighted_pressure_plate",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   196,
+   "hopper.r-1_-1",
+   555,
+   249,
+   714,
+   "hopper",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   197,
+   "hopper.r-1_0",
+   5040,
+   2295,
+   6525,
+   "hopper",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   198,
+   "hopper.r0_-1",
+   7260,
+   3274,
+   9352,
+   "hopper",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   199,
+   "hopper.r0_0",
+   2395,
+   1080,
+   3085,
+   "hopper",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   200,
+   "iron_bars.r-1_-1.p0",
+   262144,
+   140813,
+   372723,
+   "iron_bars",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   201,
+   "iron_bars.r-1_-1.p1",
+   16524,
+   9827,
+   24316,
+   "iron_bars",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   202,
+   "iron_bars.r-1_0",
+   217366,
+   121200,
+   312765,
+   "iron_bars",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   203,
+   "iron_bars.r0_-1",
+   232626,
+   122068,
+   328283,
+   "iron_bars",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   204,
+   "iron_bars.r0_0",
+   180588,
+   92210,
+   252421,
+   "iron_bars",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   205,
+   "iron_block.r-2_0",
+   29,
+   16,
+   43,
+   "iron_block",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   206,
+   "iron_block.r-1_-1",
+   1365,
+   864,
+   2174,
+   "iron_block",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   207,
+   "iron_block.r0_-1",
+   362,
+   229,
+   571,
+   "iron_block",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   208,
+   "iron_block.r0_0",
+   849,
+   556,
+   1391,
+   "iron_block",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   209,
+   "iron_door.r0_-1",
+   51,
+   30,
+   78,
+   "iron_door",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   210,
+   "iron_trapdoor.r-2_0",
+   512,
+   148,
+   552,
+   "iron_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   211,
+   "iron_trapdoor.r-1_-1",
+   4948,
+   1845,
+   6099,
+   "iron_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   212,
+   "iron_trapdoor.r0_-1",
+   945,
+   351,
+   1125,
+   "iron_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   213,
+   "iron_trapdoor.r0_0",
+   11834,
+   4388,
+   14470,
+   "iron_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   214,
+   "jungle_planks.r0_0",
+   1262,
+   988,
+   2289,
+   "jungle_planks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   215,
+   "ladder.r0_-1",
+   69808,
+   37318,
+   98392,
+   "ladder",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   216,
+   "lantern.r-1_-1",
+   9800,
+   4410,
+   12742,
+   "lantern",
+   [
+    "LK 通用 · 镂空 · 方块光 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 自发光 · 方块光 · 1fe5dbbb"
+   ]
+  ],
+  [
+   217,
+   "lantern.r0_0",
+   5880,
+   2590,
+   7560,
+   "lantern",
+   [
+    "LK 通用 · 镂空 · 方块光 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 自发光 · 方块光 · 1fe5dbbb"
+   ]
+  ],
+  [
+   218,
+   "lectern.r-1_-1",
+   63558,
+   28486,
+   83187,
+   "lectern",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   219,
+   "lectern.r-1_0",
+   21773,
+   9752,
+   28481,
+   "lectern",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   220,
+   "lectern.r0_-1",
+   15826,
+   7098,
+   20722,
+   "lectern",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   221,
+   "lectern.r0_0",
+   5623,
+   2520,
+   7359,
+   "lectern",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   222,
+   "lever.r0_-1",
+   168,
+   78,
+   216,
+   "lever",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 自发光 · 1fe5dbbb"
+   ]
+  ],
+  [
+   223,
+   "light_blue_wool.r0_0",
+   168,
+   149,
+   316,
+   "light_blue_wool",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   224,
+   "light_gray_carpet.r-1_-1",
+   2590,
+   2078,
+   4647,
+   "light_gray_carpet",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   225,
+   "light_gray_carpet.r-1_0",
+   1789,
+   1512,
+   3292,
+   "light_gray_carpet",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   226,
+   "light_gray_carpet.r0_-1",
+   846,
+   568,
+   1403,
+   "light_gray_carpet",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   227,
+   "light_gray_carpet.r0_0",
+   1509,
+   1290,
+   2793,
+   "light_gray_carpet",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   228,
+   "light_gray_concrete.r-1_-1",
+   49052,
+   40618,
+   89793,
+   "light_gray_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   229,
+   "light_gray_concrete.r-1_0",
+   34501,
+   29740,
+   64662,
+   "light_gray_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   230,
+   "light_gray_concrete.r0_-1",
+   7009,
+   5903,
+   12958,
+   "light_gray_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   231,
+   "light_gray_concrete.r0_0",
+   2883,
+   2369,
+   5271,
+   "light_gray_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   232,
+   "light_gray_stained_glass.r-1_0",
+   567,
+   258,
+   779,
+   "light_gray_stained_glass",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   233,
+   "light_gray_stained_glass.r0_0",
+   7033,
+   3730,
+   10340,
+   "light_gray_stained_glass",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   234,
+   "light_gray_stained_glass_pane.r-1_-1",
+   6508,
+   2003,
+   7260,
+   "light_gray_stained_glass_pane",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   235,
+   "light_gray_stained_glass_pane.r0_-1",
+   28900,
+   10750,
+   34900,
+   "light_gray_stained_glass_pane",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   236,
+   "lily_of_the_valley.r-1_-1",
+   48,
+   12,
+   48,
+   "lily_of_the_valley",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   237,
+   "lime_concrete.r0_-1",
+   3320,
+   2488,
+   5776,
+   "lime_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   238,
+   "lime_concrete.r0_0",
+   6280,
+   5131,
+   11370,
+   "lime_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   239,
+   "mangrove_fence.r-1_-1",
+   384,
+   242,
+   632,
+   "mangrove_fence",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   240,
+   "mangrove_stairs.r-1_-1",
+   6142,
+   3148,
+   9121,
+   "mangrove_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   241,
+   "mangrove_trapdoor.r0_0",
+   480,
+   160,
+   552,
+   "mangrove_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   242,
+   "netherite_block.r-1_-1",
+   382,
+   283,
+   665,
+   "netherite_block",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   243,
+   "note_block.r0_-1",
+   88,
+   72,
+   144,
+   "note_block",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   244,
+   "note_block.r0_0",
+   36,
+   28,
+   56,
+   "note_block",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   245,
+   "oak_button.r0_-1",
+   1632,
+   816,
+   2176,
+   "oak_button",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   246,
+   "oak_button.r0_0",
+   600,
+   300,
+   800,
+   "oak_button",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   247,
+   "oak_door.r-1_-1",
+   1260,
+   543,
+   1698,
+   "oak_door",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   248,
+   "oak_door.r-1_0",
+   420,
+   177,
+   562,
+   "oak_door",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   249,
+   "oak_door.r0_-1",
+   1448,
+   644,
+   1949,
+   "oak_door",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   250,
+   "oak_door.r0_0",
+   472,
+   217,
+   643,
+   "oak_door",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   251,
+   "oak_fence.r-1_-1",
+   19392,
+   14368,
+   35529,
+   "oak_fence",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   252,
+   "oak_fence.r0_-1",
+   2520,
+   1356,
+   3848,
+   "oak_fence",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   253,
+   "oak_leaves.r-1_-1",
+   54241,
+   18071,
+   62265,
+   "oak_leaves",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   254,
+   "oak_leaves.r-1_0",
+   20420,
+   6727,
+   23338,
+   "oak_leaves",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   255,
+   "oak_leaves.r0_-1",
+   41968,
+   13528,
+   47543,
+   "oak_leaves",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   256,
+   "oak_leaves.r0_0",
+   19088,
+   6226,
+   21749,
+   "oak_leaves",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   257,
+   "oak_log.r-1_-1",
+   2797,
+   2447,
+   5098,
+   "oak_log",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   258,
+   "oak_log.r-1_0",
+   671,
+   562,
+   1215,
+   "oak_log",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   259,
+   "oak_log.r0_-1",
+   1008,
+   916,
+   1889,
+   "oak_log",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   260,
+   "oak_log.r0_0",
+   436,
+   393,
+   818,
+   "oak_log",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   261,
+   "oak_planks.r-1_-1",
+   31152,
+   22883,
+   53802,
+   "oak_planks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   262,
+   "oak_planks.r-1_0",
+   11316,
+   8223,
+   19380,
+   "oak_planks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   263,
+   "oak_planks.r0_-1",
+   4246,
+   2580,
+   6587,
+   "oak_planks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   264,
+   "oak_planks.r0_0",
+   15394,
+   11082,
+   26427,
+   "oak_planks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   265,
+   "oak_slab.r-1_-1",
+   29157,
+   18846,
+   46978,
+   "oak_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   266,
+   "oak_slab.r-1_0",
+   24651,
+   15964,
+   39523,
+   "oak_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   267,
+   "oak_slab.r0_-1",
+   45947,
+   27070,
+   71034,
+   "oak_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   268,
+   "oak_slab.r0_0",
+   8040,
+   5158,
+   12899,
+   "oak_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   269,
+   "oak_stairs.r-1_-1",
+   21735,
+   12684,
+   33075,
+   "oak_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   270,
+   "oak_stairs.r-1_0",
+   11068,
+   6320,
+   16706,
+   "oak_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   271,
+   "oak_stairs.r0_-1",
+   77163,
+   34711,
+   105256,
+   "oak_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   272,
+   "oak_stairs.r0_0",
+   2351,
+   1370,
+   3584,
+   "oak_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   273,
+   "oak_trapdoor.r-1_-1",
+   1488,
+   395,
+   1528,
+   "oak_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   274,
+   "oak_trapdoor.r-1_0",
+   420,
+   105,
+   420,
+   "oak_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   275,
+   "oak_trapdoor.r0_-1",
+   116650,
+   37240,
+   131275,
+   "oak_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   276,
+   "oak_trapdoor.r0_0",
+   460,
+   125,
+   480,
+   "oak_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   277,
+   "observer.r0_-1",
+   24,
+   9,
+   30,
+   "observer",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   278,
+   "ochre_froglight.r-1_-1",
+   8,
+   6,
+   12,
+   "ochre_froglight",
+   [
+    "LK 通用 · 不透明 · 自发光 · 方块光 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 自发光 · 方块光 · 1fe5dbbb"
+   ]
+  ],
+  [
+   279,
+   "ochre_froglight.r-1_0",
+   24,
+   18,
+   36,
+   "ochre_froglight",
+   [
+    "LK 通用 · 不透明 · 自发光 · 方块光 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 自发光 · 方块光 · 1fe5dbbb"
+   ]
+  ],
+  [
+   280,
+   "orange_tulip.r0_-1",
+   80,
+   20,
+   80,
+   "orange_tulip",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   281,
+   "oxeye_daisy.r-2_0",
+   48,
+   12,
+   48,
+   "oxeye_daisy",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   282,
+   "oxeye_daisy.r-1_-1",
+   240,
+   60,
+   240,
+   "oxeye_daisy",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   283,
+   "oxeye_daisy.r-1_0",
+   96,
+   24,
+   96,
+   "oxeye_daisy",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   284,
+   "oxeye_daisy.r0_-1",
+   208,
+   52,
+   208,
+   "oxeye_daisy",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   285,
+   "oxeye_daisy.r0_0",
+   48,
+   12,
+   48,
+   "oxeye_daisy",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   286,
+   "oxidized_copper_trapdoor.r0_-1",
+   9832,
+   2946,
+   10808,
+   "oxidized_copper_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   287,
+   "oxidized_cut_copper_slab.r-1_-1",
+   156,
+   78,
+   234,
+   "oxidized_cut_copper_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   288,
+   "pearlescent_froglight.r-1_-1",
+   604,
+   460,
+   1052,
+   "pearlescent_froglight",
+   [
+    "LK 通用 · 不透明 · 自发光 · 方块光 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 自发光 · 方块光 · 1fe5dbbb"
+   ]
+  ],
+  [
+   289,
+   "pink_terracotta.r0_-1",
+   2324,
+   1655,
+   3972,
+   "pink_terracotta",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   290,
+   "pink_terracotta.r0_0",
+   4429,
+   3429,
+   7853,
+   "pink_terracotta",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   291,
+   "pink_tulip.r0_-1",
+   16,
+   4,
+   16,
+   "pink_tulip",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   292,
+   "pointed_dripstone.r0_-1",
+   2112,
+   1320,
+   3168,
+   "pointed_dripstone",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   293,
+   "pointed_dripstone.r0_0",
+   720,
+   450,
+   1080,
+   "pointed_dripstone",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   294,
+   "polished_andesite.r-2_0",
+   729,
+   600,
+   1328,
+   "polished_andesite",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   295,
+   "polished_andesite.r-1_-1",
+   5450,
+   2921,
+   7982,
+   "polished_andesite",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   296,
+   "polished_andesite.r-1_0",
+   1637,
+   813,
+   2292,
+   "polished_andesite",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   297,
+   "polished_andesite.r0_-1",
+   451,
+   125,
+   476,
+   "polished_andesite",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   298,
+   "polished_andesite_slab.r-2_0",
+   22,
+   7,
+   25,
+   "polished_andesite_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   299,
+   "polished_andesite_slab.r-1_-1",
+   32,
+   18,
+   49,
+   "polished_andesite_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   300,
+   "polished_andesite_slab.r-1_0",
+   110,
+   63,
+   169,
+   "polished_andesite_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   301,
+   "polished_andesite_stairs.r-1_-1",
+   3188,
+   1723,
+   4743,
+   "polished_andesite_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   302,
+   "polished_andesite_stairs.r-1_0",
+   606,
+   358,
+   930,
+   "polished_andesite_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   303,
+   "polished_blackstone_button.r-1_-1",
+   288,
+   144,
+   384,
+   "polished_blackstone_button",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   304,
+   "polished_blackstone_button.r0_-1",
+   108,
+   54,
+   144,
+   "polished_blackstone_button",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   305,
+   "polished_blackstone_button.r0_0",
+   36,
+   18,
+   48,
+   "polished_blackstone_button",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   306,
+   "polished_blackstone_pressure_plate.r-1_-1",
+   41,
+   24,
+   60,
+   "polished_blackstone_pressure_plate",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   307,
+   "polished_blackstone_stairs.r-1_-1",
+   444,
+   200,
+   604,
+   "polished_blackstone_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   308,
+   "polished_blackstone_stairs.r0_-1",
+   1042,
+   510,
+   1455,
+   "polished_blackstone_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   309,
+   "polished_blackstone_stairs.r0_0",
+   420,
+   200,
+   585,
+   "polished_blackstone_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   310,
+   "polished_blackstone_wall.r0_-1",
+   1686,
+   993,
+   2543,
+   "polished_blackstone_wall",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   311,
+   "polished_blackstone_wall.r0_0",
+   1716,
+   1004,
+   2582,
+   "polished_blackstone_wall",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   312,
+   "polished_deepslate.r-1_-1",
+   70,
+   46,
+   115,
+   "polished_deepslate",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   313,
+   "polished_deepslate.r0_-1",
+   80,
+   64,
+   144,
+   "polished_deepslate",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   314,
+   "polished_deepslate_slab.r-1_-1",
+   347,
+   237,
+   565,
+   "polished_deepslate_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   315,
+   "polished_deepslate_slab.r0_-1",
+   140,
+   138,
+   276,
+   "polished_deepslate_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   316,
+   "polished_deepslate_stairs.r-1_-1",
+   258,
+   141,
+   381,
+   "polished_deepslate_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   317,
+   "polished_deepslate_wall.r0_0",
+   244,
+   200,
+   428,
+   "polished_deepslate_wall",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   318,
+   "polished_diorite.r-2_0",
+   1392,
+   824,
+   2206,
+   "polished_diorite",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   319,
+   "polished_diorite.r-1_-1",
+   60394,
+   40723,
+   99541,
+   "polished_diorite",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   320,
+   "polished_diorite.r-1_0",
+   56292,
+   38567,
+   93197,
+   "polished_diorite",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   321,
+   "polished_diorite.r0_-1",
+   110408,
+   72903,
+   180357,
+   "polished_diorite",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   322,
+   "polished_diorite.r0_0",
+   26812,
+   19772,
+   46066,
+   "polished_diorite",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   323,
+   "polished_diorite_slab.r-1_-1",
+   16767,
+   9984,
+   26118,
+   "polished_diorite_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   324,
+   "polished_diorite_slab.r-1_0",
+   13401,
+   8040,
+   20950,
+   "polished_diorite_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   325,
+   "polished_diorite_slab.r0_-1",
+   19055,
+   14136,
+   32807,
+   "polished_diorite_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   326,
+   "polished_diorite_slab.r0_0",
+   6296,
+   3751,
+   9763,
+   "polished_diorite_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   327,
+   "polished_diorite_stairs.r-1_-1",
+   4777,
+   2712,
+   7265,
+   "polished_diorite_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   328,
+   "polished_diorite_stairs.r-1_0",
+   2555,
+   1432,
+   3846,
+   "polished_diorite_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   329,
+   "polished_diorite_stairs.r0_-1",
+   9755,
+   5466,
+   14601,
+   "polished_diorite_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   330,
+   "polished_diorite_stairs.r0_0",
+   4217,
+   2315,
+   6286,
+   "polished_diorite_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   331,
+   "polished_granite.r-1_-1",
+   2114,
+   1192,
+   3198,
+   "polished_granite",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   332,
+   "polished_granite_slab.r-1_-1",
+   8073,
+   6699,
+   14752,
+   "polished_granite_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   333,
+   "polished_granite_slab.r-1_0",
+   4334,
+   3619,
+   7941,
+   "polished_granite_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   334,
+   "poppy.r-2_0",
+   48,
+   12,
+   48,
+   "poppy",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   335,
+   "poppy.r-1_-1",
+   816,
+   204,
+   816,
+   "poppy",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   336,
+   "poppy.r-1_0",
+   160,
+   40,
+   160,
+   "poppy",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   337,
+   "poppy.r0_-1",
+   128,
+   32,
+   128,
+   "poppy",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   338,
+   "poppy.r0_0",
+   128,
+   32,
+   128,
+   "poppy",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   339,
+   "potted_allium.r-1_-1",
+   56,
+   21,
+   68,
+   "potted_allium",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   340,
+   "potted_azure_bluet.r-1_-1",
+   56,
+   21,
+   68,
+   "potted_azure_bluet",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   341,
+   "potted_dandelion.r-1_-1",
+   56,
+   21,
+   68,
+   "potted_dandelion",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   342,
+   "potted_orange_tulip.r-1_-1",
+   56,
+   21,
+   68,
+   "potted_orange_tulip",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   343,
+   "potted_poppy.r-1_-1",
+   448,
+   168,
+   544,
+   "potted_poppy",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   344,
+   "potted_red_tulip.r-1_-1",
+   56,
+   21,
+   68,
+   "potted_red_tulip",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   345,
+   "prismarine.r-1_0",
+   104,
+   80,
+   212,
+   "prismarine",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   346,
+   "prismarine_brick_stairs.r0_-1",
+   10028,
+   5015,
+   14443,
+   "prismarine_brick_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   347,
+   "prismarine_bricks.r-1_-1",
+   2120,
+   1480,
+   3564,
+   "prismarine_bricks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   348,
+   "quartz_block.r-2_0",
+   753,
+   556,
+   1306,
+   "quartz_block",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   349,
+   "quartz_block.r-1_-1",
+   9495,
+   6688,
+   16046,
+   "quartz_block",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   350,
+   "quartz_block.r-1_0",
+   425,
+   302,
+   725,
+   "quartz_block",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   351,
+   "quartz_block.r0_-1",
+   4650,
+   3177,
+   7625,
+   "quartz_block",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   352,
+   "quartz_block.r0_0",
+   1260,
+   875,
+   2080,
+   "quartz_block",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   353,
+   "quartz_bricks.r-1_-1",
+   17179,
+   13618,
+   30784,
+   "quartz_bricks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   354,
+   "quartz_bricks.r-1_0",
+   11120,
+   9008,
+   20155,
+   "quartz_bricks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   355,
+   "quartz_bricks.r0_-1",
+   4231,
+   3440,
+   7655,
+   "quartz_bricks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   356,
+   "quartz_bricks.r0_0",
+   2932,
+   2406,
+   5327,
+   "quartz_bricks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   357,
+   "quartz_slab.r-1_0",
+   109,
+   66,
+   169,
+   "quartz_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   358,
+   "quartz_slab.r0_-1",
+   3345,
+   1460,
+   4420,
+   "quartz_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   359,
+   "quartz_slab.r0_0",
+   272,
+   170,
+   470,
+   "quartz_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   360,
+   "quartz_stairs.r0_-1",
+   322,
+   144,
+   436,
+   "quartz_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   361,
+   "red_stained_glass_pane.r0_-1",
+   756,
+   306,
+   966,
+   "red_stained_glass_pane",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   362,
+   "red_stained_glass_pane.r0_0",
+   886,
+   362,
+   1139,
+   "red_stained_glass_pane",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   363,
+   "red_terracotta.r0_-1",
+   10786,
+   7254,
+   18224,
+   "red_terracotta",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   364,
+   "red_terracotta.r0_0",
+   5388,
+   4213,
+   9884,
+   "red_terracotta",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   365,
+   "red_tulip.r0_-1",
+   16,
+   4,
+   16,
+   "red_tulip",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   366,
+   "red_wool.r-2_0",
+   72,
+   29,
+   96,
+   "red_wool",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   367,
+   "red_wool.r-1_-1",
+   761,
+   659,
+   1421,
+   "red_wool",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   368,
+   "redstone_lamp.r0_-1",
+   296,
+   185,
+   444,
+   "redstone_lamp",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   369,
+   "redstone_lamp.r0_0",
+   352,
+   220,
+   528,
+   "redstone_lamp",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   370,
+   "redstone_wire.r0_-1",
+   24,
+   6,
+   24,
+   "redstone_wire",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 自发光 · 1fe5dbbb"
+   ]
+  ],
+  [
+   371,
+   "repeater.r-2_0",
+   20,
+   11,
+   28,
+   "repeater",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   372,
+   "repeater.r0_-1",
+   123,
+   72,
+   180,
+   "repeater",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   373,
+   "sand.r-1_-1",
+   288,
+   106,
+   358,
+   "sand",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   374,
+   "sand.r0_-1",
+   125,
+   55,
+   171,
+   "sand",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   375,
+   "sea_lantern.r-2_0",
+   321,
+   182,
+   498,
+   "sea_lantern",
+   [
+    "LK 通用 · 不透明 · 自发光 · 方块光 · 动画 · 1fe5dbbb"
+   ]
+  ],
+  [
+   376,
+   "sea_lantern.r-1_-1",
+   8816,
+   4276,
+   11883,
+   "sea_lantern",
+   [
+    "LK 通用 · 不透明 · 自发光 · 方块光 · 动画 · 1fe5dbbb"
+   ]
+  ],
+  [
+   377,
+   "sea_lantern.r-1_0",
+   5792,
+   2705,
+   7640,
+   "sea_lantern",
+   [
+    "LK 通用 · 不透明 · 自发光 · 方块光 · 动画 · 1fe5dbbb"
+   ]
+  ],
+  [
+   378,
+   "sea_lantern.r0_-1",
+   24371,
+   14527,
+   36869,
+   "sea_lantern",
+   [
+    "LK 通用 · 不透明 · 自发光 · 方块光 · 动画 · 1fe5dbbb"
+   ]
+  ],
+  [
+   379,
+   "sea_lantern.r0_0",
+   6400,
+   3950,
+   9965,
+   "sea_lantern",
+   [
+    "LK 通用 · 不透明 · 自发光 · 方块光 · 动画 · 1fe5dbbb"
+   ]
+  ],
+  [
+   380,
+   "short_grass.r-2_0",
+   2832,
+   708,
+   2832,
+   "short_grass",
+   [
+    "block/short_grass | solid"
+   ]
+  ],
+  [
+   381,
+   "short_grass.r-1_-1",
+   22336,
+   5584,
+   22336,
+   "short_grass",
+   [
+    "block/short_grass | solid"
+   ]
+  ],
+  [
+   382,
+   "short_grass.r-1_0",
+   7888,
+   1972,
+   7888,
+   "short_grass",
+   [
+    "block/short_grass | solid"
+   ]
+  ],
+  [
+   383,
+   "short_grass.r0_-1",
+   14512,
+   3628,
+   14512,
+   "short_grass",
+   [
+    "block/short_grass | solid"
+   ]
+  ],
+  [
+   384,
+   "short_grass.r0_0",
+   7024,
+   1756,
+   7024,
+   "short_grass",
+   [
+    "block/short_grass | solid"
+   ]
+  ],
+  [
+   385,
+   "smoker.r0_-1",
+   21,
+   9,
+   27,
+   "smoker",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   386,
+   "smooth_quartz.r-1_-1",
+   4559,
+   3264,
+   7786,
+   "smooth_quartz",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   387,
+   "smooth_quartz.r-1_0",
+   547,
+   399,
+   959,
+   "smooth_quartz",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   388,
+   "smooth_quartz.r0_-1",
+   896,
+   796,
+   1668,
+   "smooth_quartz",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   389,
+   "smooth_quartz.r0_0",
+   1430,
+   938,
+   2330,
+   "smooth_quartz",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   390,
+   "smooth_quartz_slab.r-1_-1",
+   51987,
+   31700,
+   82966,
+   "smooth_quartz_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   391,
+   "smooth_quartz_slab.r-1_0",
+   53989,
+   33226,
+   86258,
+   "smooth_quartz_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   392,
+   "smooth_quartz_slab.r0_-1",
+   166355,
+   92965,
+   252969,
+   "smooth_quartz_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   393,
+   "smooth_quartz_slab.r0_0",
+   33558,
+   21602,
+   54158,
+   "smooth_quartz_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   394,
+   "smooth_quartz_stairs.r-1_-1",
+   19553,
+   8405,
+   26333,
+   "smooth_quartz_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   395,
+   "smooth_quartz_stairs.r-1_0",
+   16541,
+   6830,
+   21900,
+   "smooth_quartz_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   396,
+   "smooth_quartz_stairs.r0_-1",
+   12412,
+   5328,
+   16528,
+   "smooth_quartz_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   397,
+   "smooth_quartz_stairs.r0_0",
+   14519,
+   7227,
+   20802,
+   "smooth_quartz_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   398,
+   "smooth_sandstone.r0_-1",
+   2013,
+   1049,
+   2987,
+   "smooth_sandstone",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   399,
+   "smooth_sandstone_stairs.r0_-1",
+   1358,
+   592,
+   1793,
+   "smooth_sandstone_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   400,
+   "smooth_stone.r-1_-1",
+   20808,
+   16222,
+   37073,
+   "smooth_stone",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   401,
+   "smooth_stone.r-1_0",
+   6540,
+   5020,
+   11585,
+   "smooth_stone",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   402,
+   "smooth_stone.r0_-1",
+   8166,
+   6263,
+   14324,
+   "smooth_stone",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   403,
+   "smooth_stone.r0_0",
+   1821,
+   1405,
+   3207,
+   "smooth_stone",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   404,
+   "smooth_stone_slab.r-2_0",
+   12,
+   5,
+   16,
+   "smooth_stone_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   405,
+   "smooth_stone_slab.r-1_-1",
+   282,
+   174,
+   454,
+   "smooth_stone_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   406,
+   "smooth_stone_slab.r-1_0",
+   264,
+   90,
+   312,
+   "smooth_stone_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   407,
+   "smooth_stone_slab.r0_-1",
+   175,
+   132,
+   304,
+   "smooth_stone_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   408,
+   "smooth_stone_slab.r0_0",
+   160,
+   88,
+   236,
+   "smooth_stone_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   409,
+   "soul_sand.r0_-1",
+   4,
+   1,
+   4,
+   "soul_sand",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   410,
+   "spruce_leaves.r-1_-1",
+   16570,
+   5117,
+   18452,
+   "spruce_leaves",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   411,
+   "spruce_leaves.r-1_0",
+   13657,
+   4272,
+   15250,
+   "spruce_leaves",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   412,
+   "spruce_leaves.r0_-1",
+   18627,
+   5881,
+   20912,
+   "spruce_leaves",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   413,
+   "spruce_leaves.r0_0",
+   14926,
+   4782,
+   16825,
+   "spruce_leaves",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   414,
+   "spruce_log.r-1_-1",
+   912,
+   490,
+   1375,
+   "spruce_log",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   415,
+   "spruce_log.r0_-1",
+   12,
+   6,
+   17,
+   "spruce_log",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   416,
+   "spruce_planks.r-1_-1",
+   394,
+   222,
+   608,
+   "spruce_planks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   417,
+   "spruce_planks.r-1_0",
+   2646,
+   1329,
+   3806,
+   "spruce_planks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   418,
+   "spruce_planks.r0_0",
+   160,
+   80,
+   230,
+   "spruce_planks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   419,
+   "spruce_slab.r-1_-1",
+   594,
+   360,
+   938,
+   "spruce_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   420,
+   "spruce_slab.r-1_0",
+   7448,
+   4150,
+   11064,
+   "spruce_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   421,
+   "spruce_slab.r0_-1",
+   30,
+   13,
+   41,
+   "spruce_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   422,
+   "spruce_slab.r0_0",
+   440,
+   250,
+   660,
+   "spruce_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   423,
+   "spruce_trapdoor.r-1_-1",
+   4876,
+   1704,
+   5722,
+   "spruce_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   424,
+   "spruce_trapdoor.r-1_0",
+   192,
+   58,
+   212,
+   "spruce_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   425,
+   "stone.r-1_-1",
+   885,
+   738,
+   1627,
+   "stone",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   426,
+   "stone.r-1_0",
+   355,
+   327,
+   682,
+   "stone",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   427,
+   "stone.r0_-1",
+   5684,
+   2484,
+   7550,
+   "stone",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   428,
+   "stone_brick_slab.r-1_-1",
+   705,
+   448,
+   1076,
+   "stone_brick_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   429,
+   "stone_brick_slab.r-1_0",
+   283,
+   243,
+   525,
+   "stone_brick_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   430,
+   "stone_brick_slab.r0_0",
+   2131,
+   1833,
+   3954,
+   "stone_brick_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   431,
+   "stone_brick_stairs.r-1_-1",
+   1076,
+   602,
+   1620,
+   "stone_brick_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   432,
+   "stone_brick_stairs.r-1_0",
+   168,
+   114,
+   264,
+   "stone_brick_stairs",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   433,
+   "stone_bricks.r-1_-1",
+   3619,
+   2836,
+   6428,
+   "stone_bricks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   434,
+   "stone_bricks.r-1_0",
+   599,
+   448,
+   1036,
+   "stone_bricks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   435,
+   "stone_bricks.r0_-1",
+   4169,
+   3045,
+   7181,
+   "stone_bricks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   436,
+   "stone_bricks.r0_0",
+   312,
+   195,
+   497,
+   "stone_bricks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   437,
+   "stone_button.r-1_0",
+   1080,
+   540,
+   1440,
+   "stone_button",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   438,
+   "stone_button.r0_-1",
+   720,
+   360,
+   960,
+   "stone_button",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   439,
+   "stone_slab.r-1_-1",
+   602,
+   480,
+   1076,
+   "stone_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   440,
+   "stone_slab.r0_-1",
+   2852,
+   2276,
+   5099,
+   "stone_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   441,
+   "stripped_oak_wood.r-1_-1",
+   604,
+   294,
+   890,
+   "stripped_oak_wood",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   442,
+   "stripped_oak_wood.r-1_0",
+   188,
+   84,
+   262,
+   "stripped_oak_wood",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   443,
+   "stripped_oak_wood.r0_-1",
+   412,
+   174,
+   554,
+   "stripped_oak_wood",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   444,
+   "stripped_oak_wood.r0_0",
+   144,
+   60,
+   192,
+   "stripped_oak_wood",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   445,
+   "tall_grass.r-1_-1",
+   10624,
+   2656,
+   10624,
+   "tall_grass",
+   [
+    "block/tall_grass_bottom | solid",
+    "block/tall_grass_top | solid"
+   ]
+  ],
+  [
+   446,
+   "tall_grass.r-1_0",
+   5472,
+   1368,
+   5472,
+   "tall_grass",
+   [
+    "block/tall_grass_bottom | solid",
+    "block/tall_grass_top | solid"
+   ]
+  ],
+  [
+   447,
+   "tall_grass.r0_-1",
+   9856,
+   2464,
+   9856,
+   "tall_grass",
+   [
+    "block/tall_grass_bottom | solid",
+    "block/tall_grass_top | solid"
+   ]
+  ],
+  [
+   448,
+   "tall_grass.r0_0",
+   3264,
+   816,
+   3264,
+   "tall_grass",
+   [
+    "block/tall_grass_bottom | solid",
+    "block/tall_grass_top | solid"
+   ]
+  ],
+  [
+   449,
+   "tinted_glass.r0_0",
+   191,
+   131,
+   321,
+   "tinted_glass",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   450,
+   "torch.r-2_-1",
+   24,
+   6,
+   24,
+   "torch",
+   [
+    "LK 通用 · 镂空 · 自发光 · 方块光 · 1fe5dbbb"
+   ]
+  ],
+  [
+   451,
+   "torchflower.r-1_-1",
+   112,
+   28,
+   112,
+   "torchflower",
+   [
+    "LK 通用 · 镂空 · 自发光 · 1fe5dbbb"
+   ]
+  ],
+  [
+   452,
+   "tripwire_hook.r-1_-1",
+   320,
+   210,
+   480,
+   "tripwire_hook",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   453,
+   "tripwire_hook.r0_-1",
+   29184,
+   19152,
+   43776,
+   "tripwire_hook",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   454,
+   "tripwire_hook.r0_0",
+   640,
+   420,
+   960,
+   "tripwire_hook",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   455,
+   "verdant_froglight.r-1_0",
+   24,
+   18,
+   36,
+   "verdant_froglight",
+   [
+    "LK 通用 · 不透明 · 自发光 · 方块光 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 自发光 · 方块光 · 1fe5dbbb"
+   ]
+  ],
+  [
+   456,
+   "warped_fence.r0_-1",
+   103778,
+   72715,
+   176202,
+   "warped_fence",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   457,
+   "warped_fence.r0_0",
+   112606,
+   78887,
+   191140,
+   "warped_fence",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   458,
+   "warped_planks.r0_-1",
+   16,
+   10,
+   24,
+   "warped_planks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   459,
+   "warped_planks.r0_0",
+   48,
+   30,
+   72,
+   "warped_planks",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   460,
+   "warped_slab.r0_-1",
+   114,
+   78,
+   190,
+   "warped_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   461,
+   "warped_slab.r0_0",
+   144,
+   96,
+   236,
+   "warped_slab",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   462,
+   "warped_trapdoor.r0_0",
+   7316,
+   2956,
+   9178,
+   "warped_trapdoor",
+   [
+    "LK 通用 · 镂空 · 1fe5dbbb",
+    "LK 通用 · 镂空 · 1fe5dbbb"
+   ]
+  ],
+  [
+   463,
+   "water.r-1_-1",
+   36884,
+   34045,
+   70890,
+   "water",
+   [
+    "LK 通用 · 半透明 · 水面 · 动画 · 1fe5dbbb",
+    "block/water_flow+water_flow | translucent+translucent"
+   ]
+  ],
+  [
+   464,
+   "water.r-1_0",
+   12968,
+   11761,
+   24621,
+   "water",
+   [
+    "LK 通用 · 半透明 · 水面 · 动画 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 水面 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 水面 · 动画 · 1fe5dbbb",
+    "block/water_still+water_still | translucent+translucent",
+    "block/water_flow+water_flow | translucent+translucent"
+   ]
+  ],
+  [
+   465,
+   "water.r0_-2",
+   1304,
+   1036,
+   2305,
+   "water",
+   [
+    "LK 通用 · 半透明 · 水面 · 动画 · 1fe5dbbb"
+   ]
+  ],
+  [
+   466,
+   "water.r0_-1",
+   167884,
+   157055,
+   324402,
+   "water",
+   [
+    "LK 通用 · 半透明 · 水面 · 动画 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 水面 · 动画 · 1fe5dbbb",
+    "block/water_flow+water_flow | translucent+translucent"
+   ]
+  ],
+  [
+   467,
+   "water.r0_0",
+   114375,
+   106123,
+   219919,
+   "water",
+   [
+    "LK 通用 · 半透明 · 水面 · 动画 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 水面 · 动画 · 1fe5dbbb",
+    "block/water_flow+water_flow | translucent+translucent"
+   ]
+  ],
+  [
+   468,
+   "water.r1_-1",
+   1190,
+   1048,
+   2228,
+   "water",
+   [
+    "LK 通用 · 半透明 · 水面 · 动画 · 1fe5dbbb"
+   ]
+  ],
+  [
+   469,
+   "water.r1_0",
+   950,
+   787,
+   1723,
+   "water",
+   [
+    "LK 通用 · 半透明 · 水面 · 动画 · 1fe5dbbb"
+   ]
+  ],
+  [
+   470,
+   "water_cauldron.r-1_-1",
+   200,
+   86,
+   264,
+   "water_cauldron",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 动画 · 1fe5dbbb"
+   ]
+  ],
+  [
+   471,
+   "water_cauldron.r0_-1",
+   4116,
+   1728,
+   5385,
+   "water_cauldron",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 动画 · 1fe5dbbb"
+   ]
+  ],
+  [
+   472,
+   "water_cauldron.r0_0",
+   390,
+   156,
+   495,
+   "water_cauldron",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 1fe5dbbb",
+    "LK 通用 · 不透明 · 动画 · 1fe5dbbb"
+   ]
+  ],
+  [
+   473,
+   "white_carpet.r-1_-1",
+   792,
+   379,
+   1154,
+   "white_carpet",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   474,
+   "white_carpet.r0_-1",
+   52038,
+   24194,
+   71347,
+   "white_carpet",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   475,
+   "white_concrete.r-2_0",
+   1272,
+   410,
+   1640,
+   "white_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   476,
+   "white_concrete.r-1_-1",
+   124963,
+   90738,
+   216397,
+   "white_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   477,
+   "white_concrete.r-1_0",
+   131213,
+   100194,
+   233084,
+   "white_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   478,
+   "white_concrete.r0_-1.p0",
+   262144,
+   199050,
+   463823,
+   "white_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   479,
+   "white_concrete.r0_-1.p1",
+   65303,
+   47538,
+   113306,
+   "white_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   480,
+   "white_concrete.r0_0",
+   80067,
+   58070,
+   139733,
+   "white_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   481,
+   "white_stained_glass.r-1_-1",
+   156,
+   112,
+   264,
+   "white_stained_glass",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   482,
+   "white_stained_glass.r-1_0",
+   116,
+   79,
+   195,
+   "white_stained_glass",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   483,
+   "white_stained_glass.r0_0",
+   266,
+   216,
+   480,
+   "white_stained_glass",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   484,
+   "white_stained_glass_pane.r-1_-1",
+   330,
+   192,
+   513,
+   "white_stained_glass_pane",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   485,
+   "white_stained_glass_pane.r0_-1",
+   864,
+   522,
+   1392,
+   "white_stained_glass_pane",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   486,
+   "white_stained_glass_pane.r0_0",
+   1116,
+   681,
+   1808,
+   "white_stained_glass_pane",
+   [
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb",
+    "LK 通用 · 半透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   487,
+   "white_wool.r-1_-1",
+   282,
+   185,
+   457,
+   "white_wool",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   488,
+   "white_wool.r0_-1",
+   24,
+   15,
+   38,
+   "white_wool",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   489,
+   "yellow_concrete.r-1_-1",
+   3916,
+   1436,
+   4945,
+   "yellow_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   490,
+   "yellow_concrete.r-1_0",
+   2355,
+   826,
+   2874,
+   "yellow_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   491,
+   "yellow_concrete.r0_-1",
+   1291,
+   593,
+   1855,
+   "yellow_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ],
+  [
+   492,
+   "yellow_concrete.r0_0",
+   1906,
+   687,
+   2327,
+   "yellow_concrete",
+   [
+    "LK 通用 · 不透明 · 1fe5dbbb"
+   ]
+  ]
+ ],
+ "version": [
+  5,
+  3,
+  31
+ ],
+ "bounds": [
+  [
+   -668.5,
+   -285.5,
+   -64.0
+  ],
+  [
+   571.5,
+   540.5,
+   3.0
+  ]
+ ]
+}

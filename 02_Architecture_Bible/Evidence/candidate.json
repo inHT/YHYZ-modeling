@@ -1,0 +1,19 @@
+{
+  "file": "Design_Reference.blend",
+  "version": "5.0.1",
+  "sha256": "b2374994eac84dce30c039df937e224dc0d56d74c737b0a63724afa5ec0f0ef4",
+  "scene": "02 · 余杭一中设计定位",
+  "objects": 74,
+  "ref_instances": 1,
+  "geometry": "70b694baeb46c624dece0f28493c4327c15bddb1d997f2cd58c8002c26464c0d",
+  "blocks": 133,
+  "faces": 5039828,
+  "zones": 32,
+  "controls": 37,
+  "docs": 4,
+  "missing": [],
+  "external_libs": 0,
+  "camera": "02 · 原始结构比例参照",
+  "render": "副本试渲.png",
+  "render_sha256": "7b69729a2c0429fabc9701949d67bd6f50838e115a85df68f570984ddd6c927b"
+}

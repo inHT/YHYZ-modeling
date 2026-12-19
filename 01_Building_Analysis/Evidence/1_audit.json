@@ -1,0 +1,1616 @@
+{
+ "stats": {
+  "总三角": 412080,
+  "总四边": 5087639,
+  "松边": 0,
+  "单面边": 4896296,
+  "多面边": 0,
+  "双面边": 7631508,
+  "同向双面边": 0,
+  "非有限顶点": 0,
+  "松点": 0,
+  "零面积": 0,
+  "异常法向": 0,
+  "重复面附加份数": 72902,
+  "反向重叠对相邻": 72902
+ },
+ "rows": [
+  [
+   279,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_1018",
+   74783,
+   59926,
+   132037,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   280,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_111",
+   97782,
+   53409,
+   139853,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-glass[镂空·高光] · 1fe5dbbb",
+    "LM-leaves_move[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   281,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_1116",
+   58421,
+   40807,
+   95491,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   282,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_1141",
+   47509,
+   45528,
+   93012,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   283,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_1191",
+   43317,
+   39456,
+   82390,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   284,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_12",
+   109021,
+   35352,
+   123968,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-leaves_move[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   285,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_1273",
+   33797,
+   32453,
+   66235,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   286,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_1303",
+   47686,
+   44673,
+   92071,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   287,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_1354",
+   50082,
+   47919,
+   97965,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   288,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_1419",
+   29540,
+   28292,
+   57817,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   289,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_167",
+   42893,
+   30533,
+   69614,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-glass[镂空·高光] · 1fe5dbbb",
+    "LM-leaves_move[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   290,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_257",
+   72989,
+   42177,
+   106632,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-glass[镂空·高光] · 1fe5dbbb",
+    "LM-leaves_move[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   291,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_276",
+   80023,
+   37728,
+   106752,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-glass[镂空·高光] · 1fe5dbbb",
+    "LM-leaves_move[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   292,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_298",
+   82736,
+   27603,
+   95238,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-leaves_move[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   293,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_326",
+   81188,
+   47123,
+   120778,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-glass[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   294,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_390",
+   84452,
+   46762,
+   123136,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-glass[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   295,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_443",
+   76000,
+   42108,
+   108218,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-glass[镂空·高光] · 1fe5dbbb",
+    "LM-leaves_move[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   296,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_504",
+   72223,
+   40450,
+   105567,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-leaves_move[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   297,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_549",
+   12981,
+   4076,
+   14487,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-leaves_move[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   298,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_557",
+   50262,
+   33313,
+   80256,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-glass[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   299,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_593",
+   84626,
+   50543,
+   128084,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-glass[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   300,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_648",
+   56292,
+   34455,
+   86482,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   301,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_681",
+   62172,
+   31558,
+   82078,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-glass[镂空·高光] · 1fe5dbbb",
+    "LM-leaves_move[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   302,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_708",
+   48625,
+   28785,
+   70657,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-glass[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   303,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_735",
+   47020,
+   29528,
+   72306,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-glass[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   304,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_751",
+   57955,
+   31468,
+   83748,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   305,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_774",
+   33076,
+   30674,
+   63718,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   306,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_813",
+   67711,
+   40180,
+   102497,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   307,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_9",
+   142650,
+   85588,
+   212167,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-glass[镂空·高光] · 1fe5dbbb",
+    "LM-leaves_move[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   308,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_915",
+   61542,
+   38380,
+   93596,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-glass[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   309,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_938",
+   55662,
+   41927,
+   94515,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-glass[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   310,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_plain_967",
+   45518,
+   42805,
+   88288,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   311,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_stacked_1432",
+   98,
+   44,
+   137,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·叠1·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   312,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_stacked_62",
+   5586,
+   2521,
+   7835,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·叠1·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   313,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_mipped_stacked_63",
+   44988,
+   21137,
+   64768,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·叠1·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   314,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_plain_13",
+   124150,
+   47635,
+   149928,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-[镂空·高光] · 1fe5dbbb.001",
+    "LM-glass[镂空·高光] · 1fe5dbbb",
+    "LM-leaves_move[镂空·高光] · 1fe5dbbb",
+    "LM-plant_move[镂空·高光] · 1fe5dbbb",
+    "LM-plant[镂空·高光] · 1fe5dbbb",
+    "LM-[镂空·自发光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   315,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_plain_1356",
+   534,
+   146,
+   559,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-[镂空·自发光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   316,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_plain_1357",
+   64,
+   16,
+   64,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·自发光·动画] · 1fe5dbbb"
+   ]
+  ],
+  [
+   317,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_plain_14",
+   71240,
+   44624,
+   106793,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-plant_move[镂空·高光] · 1fe5dbbb",
+    "LM-plant[镂空·高光] · 1fe5dbbb",
+    "LM-[镂空·自发光] · 1fe5dbbb",
+    "LM-[镂空·自发光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   318,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_plain_15",
+   81584,
+   20396,
+   81584,
+   "Linker Renderable Bake",
+   [
+    "LM-plant_move[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   319,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_plain_189",
+   54848,
+   33144,
+   80596,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-plant_move[镂空·高光] · 1fe5dbbb",
+    "LM-[镂空·自发光] · 1fe5dbbb.001",
+    "LM-plant_move[镂空·自发光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   320,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_plain_204",
+   101381,
+   39542,
+   123497,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-[镂空·高光] · 1fe5dbbb.001",
+    "LM-leaves_move[镂空·高光] · 1fe5dbbb",
+    "LM-plant_move[镂空·高光] · 1fe5dbbb",
+    "LM-plant[镂空·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   321,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_plain_349",
+   47229,
+   29807,
+   70595,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-[镂空·自发光] · 1fe5dbbb",
+    "LM-[镂空·自发光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   322,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_plain_374",
+   67637,
+   25258,
+   81020,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-[镂空·高光] · 1fe5dbbb.001",
+    "LM-leaves_move[镂空·高光] · 1fe5dbbb",
+    "LM-plant_move[镂空·高光] · 1fe5dbbb",
+    "LM-plant[镂空·高光] · 1fe5dbbb",
+    "LM-[镂空·自发光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   323,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_plain_533",
+   45920,
+   28641,
+   67941,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-[镂空·自发光] · 1fe5dbbb",
+    "LM-[镂空·自发光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   324,
+   "linker_bake_minecraft_overworld_0_0_0_cutout_plain_917",
+   4668,
+   1577,
+   5393,
+   "Linker Renderable Bake",
+   [
+    "LM-[镂空·高光] · 1fe5dbbb",
+    "LM-[镂空·高光] · 1fe5dbbb.001",
+    "LM-glass[镂空·高光] · 1fe5dbbb",
+    "LM-plant_move[镂空·高光] · 1fe5dbbb",
+    "LM-[镂空·方块光·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   325,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_0",
+   144168,
+   98887,
+   239840,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   326,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_1042",
+   61591,
+   49520,
+   112772,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   327,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_1061",
+   96332,
+   32454,
+   112397,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   328,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_1077",
+   56828,
+   44989,
+   103425,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   329,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_1109",
+   63266,
+   44926,
+   110825,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   330,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_1154",
+   77658,
+   56572,
+   137008,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   331,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_1181",
+   101383,
+   33537,
+   117518,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   332,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_120",
+   66742,
+   47457,
+   113096,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   333,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_1214",
+   57359,
+   46516,
+   105356,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   334,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_1248",
+   51771,
+   38294,
+   91916,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   335,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_1289",
+   58375,
+   41422,
+   102202,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   336,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_1317",
+   85134,
+   28886,
+   99697,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   337,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_1331",
+   49285,
+   35448,
+   86480,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   338,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_134",
+   59832,
+   43340,
+   104195,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   339,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_1390",
+   62168,
+   42434,
+   107389,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   340,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_1450",
+   5167,
+   3450,
+   8825,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   341,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_148",
+   62549,
+   43349,
+   105420,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   342,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_150",
+   96961,
+   57328,
+   149187,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   343,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_175",
+   131102,
+   82795,
+   209596,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   344,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_193",
+   88942,
+   60066,
+   146774,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   345,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_208",
+   90115,
+   61128,
+   148977,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   346,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_213",
+   66457,
+   35121,
+   96716,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   347,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_228",
+   77087,
+   54903,
+   131570,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   348,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_249",
+   73172,
+   51399,
+   122949,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   349,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_268",
+   46875,
+   36000,
+   82883,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   350,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_271",
+   74822,
+   57142,
+   131602,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   351,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_273",
+   99765,
+   53660,
+   145649,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001",
+    "LM-[不透明·自发光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   352,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_310",
+   69158,
+   49572,
+   118710,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   353,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_352",
+   57357,
+   36000,
+   91218,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   354,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_355",
+   56961,
+   36000,
+   91206,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   355,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_358",
+   95528,
+   65190,
+   159604,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   356,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_370",
+   83682,
+   42727,
+   118802,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   357,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_38",
+   116281,
+   72929,
+   185140,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   358,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_399",
+   80360,
+   52877,
+   131307,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   359,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_413",
+   78738,
+   55916,
+   134987,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   360,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_432",
+   68263,
+   48818,
+   117443,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   361,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_459",
+   85789,
+   69230,
+   156086,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   362,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_477",
+   54374,
+   34410,
+   86195,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001",
+    "LM-[不透明·自发光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   363,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_485",
+   44301,
+   34467,
+   78625,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   364,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_501",
+   41987,
+   34261,
+   76599,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   365,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_521",
+   65880,
+   33834,
+   93486,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   366,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_523",
+   54075,
+   44411,
+   98641,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   367,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_536",
+   63125,
+   49279,
+   113458,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   368,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_56",
+   82105,
+   57499,
+   139244,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   369,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_573",
+   63685,
+   48356,
+   113556,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   370,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_6",
+   88339,
+   50841,
+   134015,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001",
+    "LM-[不透明·自发光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   371,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_604",
+   82739,
+   42942,
+   117570,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   372,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_614",
+   78566,
+   57180,
+   137002,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   373,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_667",
+   86794,
+   63250,
+   150926,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   374,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_685",
+   40367,
+   31821,
+   72766,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   375,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_7",
+   45689,
+   25640,
+   66849,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·自发光·动画] · 1fe5dbbb"
+   ]
+  ],
+  [
+   376,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_703",
+   49626,
+   38153,
+   87948,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   377,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_71",
+   83797,
+   46398,
+   125126,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001",
+    "LM-[不透明·自发光] · 1fe5dbbb",
+    "LM-[不透明·自发光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   378,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_719",
+   38447,
+   30294,
+   69066,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   379,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_722",
+   58745,
+   31239,
+   85355,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   380,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_732",
+   37779,
+   27660,
+   65805,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   381,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_745",
+   63265,
+   47241,
+   111962,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   382,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_767",
+   85793,
+   29023,
+   100330,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   383,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_792",
+   38640,
+   28294,
+   68350,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   384,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_8",
+   280,
+   70,
+   280,
+   "Linker Renderable Bake",
+   [
+    "LM-water[不透明·动画·双面] · 1fe5dbbb"
+   ]
+  ],
+  [
+   385,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_82",
+   95865,
+   60000,
+   151610,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   386,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_823",
+   50362,
+   40911,
+   92545,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   387,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_857",
+   47340,
+   39286,
+   87638,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   388,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_87",
+   123103,
+   87813,
+   208577,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001",
+    "LM-[不透明·方块光·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   389,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_882",
+   39937,
+   33026,
+   73789,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   390,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_904",
+   72729,
+   53253,
+   126534,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   391,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_907",
+   50688,
+   30230,
+   78031,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   392,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_920",
+   63020,
+   48405,
+   111580,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   393,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_934",
+   45250,
+   34274,
+   80292,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   394,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_944",
+   86739,
+   28720,
+   100513,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb",
+    "LM-[不透明·高光] · 1fe5dbbb.001"
+   ]
+  ],
+  [
+   395,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_953",
+   50515,
+   38023,
+   90200,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   396,
+   "linker_bake_minecraft_overworld_0_0_0_solid_plain_988",
+   64040,
+   45499,
+   112173,
+   "Linker Renderable Bake",
+   [
+    "LM-[不透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   397,
+   "linker_bake_minecraft_overworld_0_0_0_translucent_plain_1067",
+   25350,
+   24576,
+   49920,
+   "Linker Renderable Bake",
+   [
+    "LM-water[半透明·动画·双面] · 1fe5dbbb"
+   ]
+  ],
+  [
+   398,
+   "linker_bake_minecraft_overworld_0_0_0_translucent_plain_1090",
+   22387,
+   20717,
+   42930,
+   "Linker Renderable Bake",
+   [
+    "LM-water[半透明·动画·双面] · 1fe5dbbb"
+   ]
+  ],
+  [
+   399,
+   "linker_bake_minecraft_overworld_0_0_0_translucent_plain_1234",
+   17611,
+   16331,
+   33859,
+   "Linker Renderable Bake",
+   [
+    "LM-water[半透明·动画·双面] · 1fe5dbbb"
+   ]
+  ],
+  [
+   400,
+   "linker_bake_minecraft_overworld_0_0_0_translucent_plain_16",
+   77961,
+   39812,
+   110892,
+   "Linker Renderable Bake",
+   [
+    "LM-glass[半透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   401,
+   "linker_bake_minecraft_overworld_0_0_0_translucent_plain_17",
+   31494,
+   12364,
+   39653,
+   "Linker Renderable Bake",
+   [
+    "LM-water[半透明·双面] · 1fe5dbbb",
+    "LM-glass[半透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   402,
+   "linker_bake_minecraft_overworld_0_0_0_translucent_plain_426",
+   48530,
+   30606,
+   77271,
+   "Linker Renderable Bake",
+   [
+    "LM-glass[半透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   403,
+   "linker_bake_minecraft_overworld_0_0_0_translucent_plain_498",
+   1837,
+   917,
+   2728,
+   "Linker Renderable Bake",
+   [
+    "LM-water[半透明·动画·双面] · 1fe5dbbb"
+   ]
+  ],
+  [
+   404,
+   "linker_bake_minecraft_overworld_0_0_0_translucent_plain_636",
+   19527,
+   17335,
+   36690,
+   "Linker Renderable Bake",
+   [
+    "LM-water[半透明·动画·双面] · 1fe5dbbb"
+   ]
+  ],
+  [
+   405,
+   "linker_bake_minecraft_overworld_0_0_0_translucent_plain_68",
+   21658,
+   20027,
+   41599,
+   "Linker Renderable Bake",
+   [
+    "LM-water[半透明·动画·双面] · 1fe5dbbb"
+   ]
+  ],
+  [
+   406,
+   "linker_bake_minecraft_overworld_0_0_0_translucent_plain_730",
+   4599,
+   3426,
+   7952,
+   "Linker Renderable Bake",
+   [
+    "LM-glass[半透明·高光] · 1fe5dbbb"
+   ]
+  ],
+  [
+   407,
+   "linker_bake_minecraft_overworld_0_0_0_translucent_plain_835",
+   21304,
+   20136,
+   41375,
+   "Linker Renderable Bake",
+   [
+    "LM-water[半透明·动画·双面] · 1fe5dbbb"
+   ]
+  ],
+  [
+   408,
+   "linker_bake_minecraft_overworld_0_0_0_translucent_plain_873",
+   16759,
+   16103,
+   32823,
+   "Linker Renderable Bake",
+   [
+    "LM-water[半透明·动画·双面] · 1fe5dbbb"
+   ]
+  ],
+  [
+   409,
+   "linker_bake_minecraft_overworld_0_0_0_translucent_plain_890",
+   23372,
+   21067,
+   44133,
+   "Linker Renderable Bake",
+   [
+    "LM-water[半透明·动画·双面] · 1fe5dbbb"
+   ]
+  ],
+  [
+   410,
+   "linker_bake_minecraft_overworld_0_0_0_translucent_stacked_1372",
+   16,
+   4,
+   16,
+   "Linker Renderable Bake",
+   [
+    "LM-water[半透明·叠1·动画·双面] · 1fe5dbbb"
+   ]
+  ],
+  [
+   411,
+   "linker_bake_minecraft_overworld_0_0_0_translucent_stacked_161",
+   176,
+   55,
+   197,
+   "Linker Renderable Bake",
+   [
+    "LM-water[半透明·叠1·动画·双面] · 1fe5dbbb"
+   ]
+  ]
+ ],
+ "version": [
+  5,
+  0,
+  119
+ ],
+ "bounds": [
+  [
+   -541.0,
+   -284.5,
+   -64.0
+  ],
+  [
+   580.5,
+   537.5,
+   21.0
+  ]
+ ]
+}

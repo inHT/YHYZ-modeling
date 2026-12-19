@@ -1,0 +1,60 @@
+from sheet import *
+head('04','教学东廊与看台之间','C04    /    平面向上为 +Y    /    左图为原始 BU，设计尺寸为 m')
+title(65,210,'A     三处桥面')
+title(528,210,'B     中间平台与弧形内缘')
+x,y,z,a=np.load(p/'Evidence/surface.npy').T
+def plot(xx,yy,k,X,Y):return xx+k*(X-42.5),yy-k*(Y-64)
+def raw(xx,yy,k,lo,hi):
+    for ht,c in [(-42,'#D3D9D5'),(-35,'#A1B5B4'),(-33,sea),(-32,wood)]:
+        m=(x>33)&(x<52)&(y>lo)&(y<hi)&(z==ht)
+        for i,j in zip(x[m],y[m]):
+            q,r=plot(xx,yy,k,i,j)
+            box(q-k/2,r-k/2,q+k/2,r+k/2,c)
+raw(172,677,6.45,3,127)
+for b in [118,64,12]:
+    q,r=plot(172,677,6.45,42.5,b)
+    ln(244,r,289,r,orange)
+    tx(299,r,'Y = '+str(b),22,orange,True)
+    tx(299,r+34,'中部开孔' if b==64 else '直桥',20,mute)
+ln(463,205,463,1086,light)
+raw(654,461,15,51,77)
+tx(654,684,'模型水平面取样',18,mute,False,'mm')
+poly([(879,461),(855,448),(855,474)],orange)
+ln(805,461,861,461,orange,2)
+# 中心开口与桥板以同一投影比例绘制
+box(922,264,974,657,'#A1B5B4');box(1200,264,1250,657,'#A1B5B4')
+box(974,264,1200,657,'#D3D9D5')
+box(936,296,1225,626,'#C5DAD6',sea,3)
+oval(1080,461,52.5,90,paper,sea,4)
+oval(1080,461,60,97,None,sea,1)
+for i in [340,586]:
+    ln(950,i,1208,i,sea,3)
+    poly([(1210,i),(1194,i-8),(1194,i+8)],sea)
+tx(1080,461,'开孔',20,sea,True,'mm')
+tx(1080,684,'方案平面    /    保留两侧通路',18,mute,False,'mm')
+vertical(1273,296,626,'16.06')
+title(1390,295,'设计控制')
+para(1390,350,['内孔约 5.10 × 8.76','上、下各余约 3.65','两处直桥宽约 7.30','边缘另扣栏杆宽度'],43,20)
+para(1390,563,['P031 证实弧边。','椭圆与尺寸为推断。'],40,20)
+ln(522,731,1735,731,light)
+title(525,776,'C     实体通行带剖面    /    穿过 Y = 55 BU')
+tx(1733,776,'桥面与看台同高，短梯位于教学一侧',19,mute,False,'rm')
+base=1063;k=31
+def pt2(x,z):return 1010+x*k,base-z*k
+def rb(x,h,u,v,c,e=ink):box(*pt2(x,h),*pt2(u,v),c,e)
+rb(-13,3.80,-2.03,4.35,shade)
+rb(0,4.85,10.3,5.65,'#90B6B3')
+rb(10.3,4.85,20,5.65,shade)
+for j in range(7):rb(-2.03+j*.29,3.8+j*.1625,-2.03+(j+1)*.29,4.35+(j+1)*.1625,shade)
+for xx in [-11,-3.5,0,9.7,17]:rb(xx,0,xx+.45,3.8 if xx<0 else 4.85,white)
+ln(539,base,1714,base,ink,3)
+for h,xx,color in [(4.35,-12,ink),(5.65,3.5,sea),(5.65,13,ink)]:
+    q,r=pt2(xx,h);tx(q,r-28,'+%.2f'%h,20,color,True)
+vertical(1173,base-4.85*k,base,'4.85')
+person(1310,base-5.65*k,k)
+tx(867,995,'8 级',18,orange,True,'mm')
+tx(725,1092,'T05    教学二层',19,mute,True,'mm')
+tx(1150,1092,'路面  0.00',19,mute,True,'mm')
+tx(1500,1092,'F01    看台平台',19,mute,True,'mm')
+foot('04','原始桥面    Z = −33 BU     ·     中间开孔取 X = 42.5 截线复核     ·     梁厚及净空为造型预留，未作工程验算')
+save('04_跨路平台')
