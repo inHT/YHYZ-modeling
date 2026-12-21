@@ -31,6 +31,16 @@ def reg(t,use=True):
 def skip(f,n):
  if n.startswith(('RA1段','南折','折廊口','双层下框','廊下实板','浅色板端','双分层线','梁底横框','廊面竖框','框架柱')):return True
  if f=='RF' and n.startswith(('雨落4','沟端板','沟外翻边','北檐沟底')):return True
+ if q=='T02':
+    if n in ('雨落1立管','雨落1管箍','雨落1箍座','雨落1集水座'):return True
+    if f in ('F01','F02','F03'):
+        if n.startswith('教室01_') and not n.split('_')[1].startswith(('W1','DR1','廊窗','内窗板','教室边梁','跨中梁')):return True
+        if n in ('教室02_侧白框','教室02_横收头','教室02_屏衬','教室02_竖片'):return True
+    if f=='F04' and n in ('教室01_侧白框','教室01_框下槛','教室02_侧白框','教室02_横收头','教室02_屏衬','教室02_竖片'):return True
+ if q=='T03':
+    if n=='西口台阶':return True
+    if f in ('F02','F03') and n.startswith(('西廊台板','西侧板端','悬挑承托','西台外栏','西台返栏','通风山墙')):return True
+ if q!='T04' and n in ('教室05_侧白框','教室05_侧壁'):return True
  if q=='T04':
     if n.startswith(('西廊门洞','西廊头框','教室外墙','梯间W2_','雨落4立管','雨落4管箍','雨落4箍座','雨落4集水座')):return True
     if f=='F01' and n.startswith(('教室05_','外廊内墙','梯厅廊墙','梯厅踢脚','廊侧踢脚','梯端')):return True
@@ -84,7 +94,7 @@ def south(i,z):
  for off in [.043,.185]:gapband('双分层线',A+.30,13.023,S-.124,S-.083,bottom+off,bottom+off+.068,cut,'墙')
  if i in (2,4):
     for a,b in zip(parts,parts[1:]):
-        for l,r in subtract(a+.275,b-.275,open1):
+        for l,r in subtract(a+.275,b-.275,open1+([(-43.885,-37.875)] if major and i==2 else [])):
             panel('双层下框',l,r,S if a<interface[1] else S-.083,S+.19,z,z+.33)
  if i==4:
     # 仅在教学翼板侧抬边，绕开三层连廊女儿墙。
@@ -98,6 +108,18 @@ holes=union_all([oval(x,y1+.131,.055,.055,24) for x in (-52.03,-28.93,-7.03)])
 prism('北檐沟底',rect(A-.955,12.634,y1,y1+.262)-holes,20.062,20.092,'铁')
 B('沟外翻边',A-.955,12.634,y1+.262,y1+.291,20.062,20.287,'顶')
 B('沟端板',A-.955,A-.926,y1,y1+.262,20.092,20.27,'铁')
+if q!='T04':
+ # 东廊已具有角部立管及其托座，外框按支架断面和转角横线逐层留槽。
+ holes=union_all([rect(12.886,12.918,v,v+.048) for v in [1.28,5.02,8.92,12.82,16.72,19.32]])
+ for i,z in enumerate(T[:-1],1):
+    level(i,z);t=T[i];h=t-.23
+    edge=rect(13.062,13.14,t-.60,t)
+    for off in (.043,.185):edge|=rect(13.023,13.062,t-.60+off,t-.60+off+.068)
+    for a,b in [(2.92,4.19),(12.69,E)]:
+        plate=rect(a,b,z,t)-holes-edge
+        patch('教室05_侧白框',plate,N,N+.115,'墙')
+        patch('教室05_外缘',plate-rect(13.062,E,z,t),N+.115,N+.19,'墙')
+    for a in [3.99,12.69]:patch('教室05_侧壁',rect(a,a+.2,z,h)-holes,nw,N,'瓷')
 exec(compile((base/(q+'.py')).read_text('utf-8-sig'),q+'.py','exec'))
 assert q==q0
 for key,ss in g.C.items():

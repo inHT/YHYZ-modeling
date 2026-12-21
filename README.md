@@ -16,7 +16,7 @@
 
 根据已有 Minecraft 地图导出模型，结合现场照片与公开资料，在 Blender 中重建余杭第一中学（杭州二中余杭学校）的校园建筑，并推进到可继续编辑的三维可视化工程。建模与文档整理过程中使用了 AI 辅助。
 
-当前公开仓库对应本地工作区 `YHYZ-modeling`。工程仍在进行中：第一至第三阶段已完成，第四阶段分区建模已确认 3 / 32 区。
+当前公开仓库对应本地工作区 `YHYZ-modeling`。工程仍在进行中：第一至第三阶段已完成，第四阶段分区建模已完成 12 / 32 区，其中 10 区已确认，2 区待确认。
 
 ![第三阶段整体白模](03_Main_Structure/Preview/白模_01_整体等轴测.png)
 
@@ -29,7 +29,7 @@
 | 1 | 原始建筑分析与结构调查 | 已完成 |
 | 2 | 建筑设计规划与 Architecture Bible | 已完成 |
 | 3 | 建筑主体结构现实化重建 | 已完成 |
-| 4 | 指定建筑区域的分区建模 | T06、T01 v03、T05 v02 已确认，C04 v01 已建模待确认 |
+| 4 | 指定建筑区域的分区建模 | T06、T01 v03、T05 v02、C04 v01 已确认，T04 v02、T03 v01、T02 v01、F01 v01 已确认，T07 v01 已确认，G01 v01 已确认，L01 与 L02 v01 待确认 |
 | 5 | 建筑立面与真实构造细节 | 未开始 |
 | 6 | 真实材质、UV 与纹理制作 | 未开始 |
 | 7 | 校园环境、自然光照与最终渲染 | 未开始 |
@@ -40,14 +40,19 @@
 - [T06 教学门厅及西廊](04_Zone_Modeling/T06/T06_Progress_Report.md)
 - [T01 教学一翼 v03](04_Zone_Modeling/T01/T01_Progress_Report_v03.md)
 - [T05 教学东侧通廊 v02](04_Zone_Modeling/T05/T05_Progress_Report_v02.md)
+- [C04 看台跨路平台 v01](04_Zone_Modeling/C04/C04_Progress_Report.md)
 
-[C04 看台跨路平台 v01](04_Zone_Modeling/C04/C04_Progress_Report.md) 已完成本轮建模，等待确认。可查看[三桥预览](04_Zone_Modeling/C04/Evidence/分区总览.jpg)和[剖面检查](04_Zone_Modeling/C04/Evidence/平剖与净空.jpg)。
+已确认 [T04 v02 西梯及北端墙修订](04_Zone_Modeling/T04/T04_Progress_Report_v02.md)、[T03 教学三翼](04_Zone_Modeling/T03/T03_Progress_Report.md) 和 [T02 教学二翼](04_Zone_Modeling/T02/T02_Progress_Report.md)。[F01 看台及附房](04_Zone_Modeling/F01/F01_Progress_Report.md) 已确认。[T07 三院](04_Zone_Modeling/T07/T07_Progress_Report.md) 已确认。可看[三院总览](04_Zone_Modeling/T07/Evidence/三院总览.jpg)、[南院下行梯](04_Zone_Modeling/T07/Evidence/南院下行梯.jpg)、[实景对读](04_Zone_Modeling/T07/Evidence/实景对读.jpg)和[预览索引](04_Zone_Modeling/T07/Evidence/审阅索引.jpg)。独立检查点保留在本机。
+
+[G01 临街主门](04_Zone_Modeling/G01/G01_Progress_Report.md) 已确认。可看[主门总览](04_Zone_Modeling/G01/Evidence/主门总览.jpg)、[实景对读](04_Zone_Modeling/G01/Evidence/实景对读.jpg)、[门洞实测](04_Zone_Modeling/G01/Evidence/门洞实测.jpg)和[预览索引](04_Zone_Modeling/G01/Evidence/审阅索引.jpg)。
+
+当前主工程包含立春图书馆 [L01 东馆](04_Zone_Modeling/L01/L01_Progress_Report.md) 与 [L02 低厅](04_Zone_Modeling/L02/L02_Progress_Report.md)，均待确认。可看[两馆总览](04_Zone_Modeling/L02/Evidence/两馆总览.jpg)、[剖切平面](04_Zone_Modeling/L02/Evidence/两馆平面.jpg)、[东馆对照](04_Zone_Modeling/L01/Evidence/实景对读.jpg)及[低厅内景](04_Zone_Modeling/L02/Evidence/西厅内景.jpg)。低厅功能和座席数是建模推定。
 
 ## 打开工程
 
 1. 安装 [Git LFS](https://git-lfs.com/)，再克隆本仓库。根工程 `真实校园建筑项目.blend` 通过 LFS 存储。
 2. 使用 **Blender 5.0.1** 打开根目录下的 [`真实校园建筑项目.blend`](真实校园建筑项目.blend)。整个正式建模都在这一份工程中进行。
-3. 场景中保留一份隐藏的原始 Minecraft 参照。分区可用对应视图层单独检查，例如「C04 · 单区检查」「T05 · 单区检查」「T01 · 单区检查」。
+3. 场景中保留一份隐藏的原始 Minecraft 参照。分区可用对应视图层单独检查，例如「立春图书馆 · 两区合看」「L01 · 单区检查」「L02 · 单区检查」「G01 · 单区检查」「T07 · 单区检查」「F01 · 单区检查」「T04 · 单区检查」「C04 · 单区检查」「T05 · 单区检查」「T01 · 单区检查」。T04 与 T05 共用北端墙保留在 T05 集合，可在 ViewLayer 中选择相机 Z04_35_北端方格封墙查看接缝。
 
 克隆示例：
 
@@ -86,7 +91,15 @@ YHYZ-modeling/
     ├── T06/
     ├── T01/
     ├── T05/
-    └── C04/
+    ├── C04/
+    ├── T04/
+    ├── T03/
+    ├── T02/
+    ├── F01/
+    ├── T07/
+    ├── G01/
+    ├── L01/
+    └── L02/
 ```
 
 ## 阅读顺序

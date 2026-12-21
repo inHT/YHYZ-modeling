@@ -1,0 +1,129 @@
+"""沿用第三阶段原有测线，并记录一次本机工作台复渲的进程内存。"""
+import bpy,sys,time,json,ctypes
+from pathlib import Path
+from mathutils import Vector
+p=Path(__file__).resolve().parents[1];e=p/'Evidence';wings=p.parent/'T04'
+last=p.parents[1]/'03_Main_Structure'
+name=sys.argv[-1]
+path=p.parents[1]/'真实校园建筑项目.blend' if name=='root' else p/(name+'.blend')
+tag='regression' if name=='root' else 'checkreg'
+bpy.ops.wm.open_mainfile(filepath=str(path),use_scripts=False)
+s=bpy.context.scene
+dg=bpy.context.evaluated_depsgraph_get()
+import hashlib
+exec((p/'Scripts/grid.py').read_text('utf-8-sig'))
+r={'sha':hashlib.sha256(path.read_bytes()).hexdigest()}
+assert r['sha']==json.loads((e/('verified.json' if name=='root' else 'checked.json')).read_text('utf8'))['sha']
+src=(last/'Scripts/verify.py').read_text('utf8')
+# 从 03 阶段的空院变为有局部构筑物。保留原测点并改核相应屋面，另测露天位置。
+src=src.replace("y*.73,.1,1,None)","y*.73,.1,1,3.173575 if y==7 else None)")
+exec(src[src.index('def hit('):src.index('s.render.filepath=')])
+before=json.loads((last/'Evidence/root.json').read_text('utf8'))['rays']
+r['回测数']=len(r['rays'])
+r['高度变化']={k:v for k,v in r['rays'].items() if v[0]!=before[k][0]}
+print('开始旧区复测',flush=True)
+assert set(r['高度变化'])=={'庭院7'} and '夹胶板' in r['高度变化']['庭院7'][1] and len(r['rays'])==len(before)
+# 原 T06 的各项复测，包括从 T01 西梯穿过的接口。
+previous=p.parent/'T06'
+v=(previous/'Scripts/verify.py').read_text('utf8')
+v=v.replace("test('露天院',-10,y,.1,None,1)","test('露天院',-10,y,.1,{5:3.295075,44:.138,80:None}[y],1)")
+import textwrap
+data={}
+exec(textwrap.dedent(v[v.index(' tests=[];bad=[]'):v.index(' print(\'区域范围')]))
+assert not data['obstructions'] and not data['verticalIssues']
+prior=json.loads((previous/'Evidence/root.json').read_text('utf8'))
+r['西廊投点变更']=[]
+assert len(data['tests'])==len(prior['tests']) and data['passage']==prior['passage']
+for aa,bb in zip(data['tests'],prior['tests']):
+    if aa!=bb:
+        r['西廊投点变更'].append([aa,bb])
+        assert aa[:5]==bb[:5] and aa[7].startswith('T07_') and (aa[0]=='露天院' or aa[5:7]==bb[5:7]),(aa,bb)
+r['T06回测']=len(data['tests'])+len(data['passage'])
+# 按原代码复跑 T01 的实际入口、梯间与接廊测线。
+import numpy as np
+prev1=p.parent/'T01'
+v=(prev1/'Scripts/V03/verify.py').read_text('utf8')
+data={}
+diff=json.loads((prev1/'Evidence/V03/delta.json').read_text('utf8'))
+items=[ob for ob in s.objects if ob.get('区域')=='T01']
+exec(textwrap.dedent(v[v.index(' tests=[];bad=[]'):v.index(" print('区域范围")]))
+prior=json.loads((prev1/'Evidence/V03/root.json').read_text('utf8'))
+assert not data['obstructions'] and not data['verticalIssues']
+for key in ['tests','passage','west','glazing','headroom','门组']:
+    assert json.loads(json.dumps(data[key]))==prior[key],key
+r['T01回测']=data['checks']
+r['T01西梯']=len(data['west'])
+# 保留车道测线的位置与距离。原来的厚板已分为边梁和楼板。
+import collections
+t5=p.parent/'T05'
+items=[ob for ob in s.objects if ob.get('区域')=='T05'];data={}
+rt=(t5/'Scripts/V02/routes.py').read_text('utf-8-sig').replace("e/'layout.json'","t5/'Evidence/V02/layout.json'")
+rt=rt.replace("up,6.,'跨路桥面',4.75","up,6.,'边梁',4.75")
+# 接楼完成后，翼楼板和檐底衬条与 T01 同型。沿原测线分别测衬底和主体板底。
+rt=rt.replace("i==0 and (y<-21.17 or y>-6.57)","(y<a+.86 or y>b-.86)").replace("T0%d_RF_长翼坡屋面","T0%d_RF_单坡屋面")
+rt=rt.replace("'庭院' if not h","'墙脚通边石' if not h")
+exec(rt)
+assert not data['errors'],data['errors'][:3]
+assert all(a[6].startswith('C04_') for a in data['rays'] if a[0]=='车道净空')
+r['T05回测']=len(data['rays'])+len(data['stairs'])+len(data['bridge'])
+r['T05车道']=sum(a[0]=='车道净空' for a in data['rays'])
+print('T05 结束',flush=True)
+c4=p.parent/'C04'
+def rerun(path,variables):
+    env=dict(globals());env.update(variables);env['data']={}
+    exec(path.read_text('utf-8-sig'),env)
+    return env['data']
+v4=rerun(c4/'Scripts/routes.py',dict(e=c4/'Evidence'))
+assert not v4['errors'],v4['errors'][:3]
+r['C04回测']=len(v4['rays'])
+# 直接在最终根工程上重跑三翼测线和 225 个分间墙定位点。
+print('C04 结束',flush=True)
+for wing in ['T04','T03','T02']:
+    print(wing,flush=True)
+    ep=wings/'Evidence/V02' if wing=='T04' else p.parent/wing/'Evidence'
+    v=json.loads((ep/'verified.json').read_text('utf8'))
+    its=[o for o in s.objects if o.type=='MESH' and o.get('区域')==wing]
+    new=rerun((wings/'Scripts/V02/routes.py' if wing=='T04' else wings/'Scripts/routes.py'),dict(e=ep,q=wing,items=its,dy=v['Y平移']))
+    assert not new['obstructions'] and not new['verticalIssues'],(wing,new['verticalIssues'][:2],new['obstructions'][:2])
+    assert len(its)==v['图层'][wing+' · 单区检查'] and len(new['west'])==len(v['west']) and new['checks']==v['checks']
+    planes=json.loads((ep/'planes.json').read_text('utf8'))['分间墙']
+    for i,j,x,y,z,name0,pos in planes:
+        hit,pt,_,_,obj,_=s.ray_cast(dg,Vector((x+.41,y+v['Y平移'],z)),Vector((-1,0,0)),distance=.40)
+        assert hit and obj.name==name0 and abs(pos-pt.x)<.0001,(wing,name0)
+    r[wing+'回测']=new['checks']+len(new['west'])+len(planes)
+print('复测 F01',flush=True)
+f01=p.parent/'F01'
+v0=rerun(f01/'Scripts/routes.py',dict(e=f01/'Evidence'))
+assert not v0['errors'] and len(v0['rays'])==4978
+r['F01回测']=len(v0['rays'])
+print('重测三院',flush=True)
+old7=rerun(p.parent/'T07/Scripts/raytest.py',dict(e=p.parent/'T07/Evidence'))
+assert not old7['errors'] and len(old7['rays'])==11588
+r['T07回测']=len(old7['rays'])
+print('重测主门',flush=True)
+my=rerun(p/'Scripts/raytest.py',dict(e=e))
+check=json.loads((e/('verified.json' if name=='root' else 'checked.json')).read_text('utf8'))
+assert not my['errors'] and my['by']==check['by']
+assert len(my['rays'])==len(check['rays'])
+for x,y in zip(my['rays'],check['rays']):
+    assert x[:6]==y[:6] and (x[6]==y[6] or abs(x[6]-y[6])<.00001),(x,y)
+r['G01回测']=len(my['rays']);r['G01分组']=my['by']
+r['总计']=sum(v for k,v in r.items() if k.endswith('回测') or k in ('T01西梯','回测数'))
+assert r['总计']==45172+len(my['rays'])
+r['原生调用']=[s.n,s.ties,s.fallback]
+s=s.sc
+if name!='root':
+    (e/(tag+'.json')).write_text(json.dumps(r,ensure_ascii=False,indent=1),'utf8')
+    print('综合复查通过',r['总计'])
+    raise SystemExit(0)
+s.render.filepath=str(e/(tag+'.png'))
+t=time.perf_counter()
+bpy.ops.render.render(write_still=True)
+r['工作台复渲秒']=round(time.perf_counter()-t,3)
+class Counters(ctypes.Structure):
+ _fields_=[('size',ctypes.c_ulong),('faults',ctypes.c_ulong),('peak',ctypes.c_size_t),('other',ctypes.c_size_t*7)]
+info=Counters();info.size=ctypes.sizeof(info)
+assert ctypes.windll.psapi.GetProcessMemoryInfo(ctypes.c_void_p(-1),ctypes.byref(info),info.size)
+r['峰值工作集MiB']=round(info.peak/(1024*1024),1)
+print({k:v for k,v in r.items() if k!='rays'})
+(e/(tag+'.json')).write_text(json.dumps(r,ensure_ascii=False,indent=1),'utf8')

@@ -1,0 +1,110 @@
+# 云盘冷备份清单
+
+更新于 2026-12-20。第一至第四批已完成。第五批 Evidence 图未上传，仍留本地。
+
+云盘位置：`G:\我的云端硬盘\YHYZ-modeling-archive\`  
+网页文件夹：`我的云端硬盘 / YHYZ-modeling-archive`
+
+取回方法：把对应 `.blend` 从上述云盘路径复制回原来的本地路径。Google Drive 需保持“在线访问文件”，不要再把工作目录加进“计算机备份”。
+
+## 本地仍保留
+
+| 文件 | SHA-256 |
+|---|---|
+| `真实校园建筑项目.blend` | `35747a47bc9773718876abfd6f4eb8b9abebb045f32c5b9cdd5190d4d8fd19b5` |
+| `04_Zone_Modeling\F01\Project_Building_Zone_F01_v01.blend` | 同上 |
+| `04_Zone_Modeling\F01\Backup\06_完稿.blend` | 同上，F01 确认前先留 |
+| `04_Zone_Modeling\T04\Project_Building_Zone_T04_v02.blend` | `5071835f44e4f727d0b6bcef4943b51372e9bbf73d7fedb094810790f2e24074` |
+| `04_Zone_Modeling\F01\Backup\T04_v02.blend` | 同上 |
+| `04_Zone_Modeling\F01\Backup\01_附房.blend` 至 `05_复核.blend` | F01 过程备份，确认前先留 |
+| 三份 `MC地图*.blend` | 原始参考 |
+| `02_Architecture_Bible\Backup\00_真实校园建筑项目.blend` | 0.16 MB |
+| 脚本、报告、json、csv、md、Preview、Evidence、参考图、`.git` | 未外置 |
+
+## 01_过程备份
+
+| 原本地路径 | 云盘路径 | 字节 | SHA-256 前 12 位 |
+|---|---|---:|---|
+| `04_Zone_Modeling\T06\Backup\01_门廊.blend` | `01_过程备份\T06\01_门廊.blend` | 213778846 | `e8aed51b7ac4` |
+| `04_Zone_Modeling\T06\Backup\02_环廊.blend` | `01_过程备份\T06\02_环廊.blend` | 214284266 | `a12aaf96ff81` |
+| `04_Zone_Modeling\T06\Backup\03_联检.blend` | `01_过程备份\T06\03_联检.blend` | 214478363 | `5be44f39449c` |
+| `04_Zone_Modeling\T01\Backup\01_双层样段.blend` | `01_过程备份\T01\01_双层样段.blend` | 214500290 | `d1c2f0185250` |
+| `04_Zone_Modeling\T01\Backup\02_五层联检.blend` | `01_过程备份\T01\02_五层联检.blend` | 215125637 | `e39cf403ca31` |
+| `04_Zone_Modeling\T01\Backup\03_节点修订.blend` | `01_过程备份\T01\03_节点修订.blend` | 215169214 | `07a571b1e851` |
+| `04_Zone_Modeling\T01\Backup\V02\01_西梯联检.blend` | `01_过程备份\T01\V02\01_西梯联检.blend` | 215237152 | `b04ca02f9cff` |
+| `04_Zone_Modeling\T01\Backup\V02\02_平接复查.blend` | `01_过程备份\T01\V02\02_平接复查.blend` | 215235436 | `46134cf5a469` |
+| `04_Zone_Modeling\T01\Backup\V03\01_门厅联检.blend` | `01_过程备份\T01\V03\01_门厅联检.blend` | 215222619 | `d49524867fcd` |
+| `04_Zone_Modeling\T05\Backup\01_梯间与桥口.blend` | `01_过程备份\T05\01_梯间与桥口.blend` | 216075120 | `896a09f275ef` |
+| `04_Zone_Modeling\T05\Backup\02_四翼联检.blend` | `01_过程备份\T05\02_四翼联检.blend` | 216754133 | `73e803ff9cf7` |
+| `04_Zone_Modeling\T05\Backup\03_收边复验.blend` | `01_过程备份\T05\03_收边复验.blend` | 216780604 | `dc93497f050d` |
+| `04_Zone_Modeling\T05\Backup\04_节点校准.blend` | `01_过程备份\T05\04_节点校准.blend` | 216822994 | `9b7c5808f2a3` |
+| `04_Zone_Modeling\T05\Backup\V02\01_梯口敞开.blend` | `01_过程备份\T05\V02\01_梯口敞开.blend` | 216712162 | `32f96199e58c` |
+| `04_Zone_Modeling\T05\Backup\V02\02_四翼折坡.blend` | `01_过程备份\T05\V02\02_四翼折坡.blend` | 216737666 | `506c07ebfe82` |
+| `04_Zone_Modeling\C04\Backup\01_桥板与梁柱.blend` | `01_过程备份\C04\01_桥板与梁柱.blend` | 216810837 | `69018e5beb7d` |
+| `04_Zone_Modeling\C04\Backup\02_桥面与边沟.blend` | `01_过程备份\C04\02_桥面与边沟.blend` | 217074339 | `ef5a6db45286` |
+| `04_Zone_Modeling\C04\Backup\03_内外防护.blend` | `01_过程备份\C04\03_内外防护.blend` | 217176154 | `b866159669fc` |
+| `04_Zone_Modeling\C04\Backup\04_节点复核.blend` | `01_过程备份\C04\04_节点复核.blend` | 217193328 | `87a21ad47d86` |
+| `04_Zone_Modeling\T04\Backup\01_装配.blend` | `01_过程备份\T04\01_装配.blend` | 217934236 | `7d73c5b62be3` |
+| `04_Zone_Modeling\T04\Backup\V02\01_修订.blend` | `01_过程备份\T04\V02\01_修订.blend` | 219199570 | `1f3ba0c9d4b4` |
+
+## 02_分区检查点
+
+| 原本地路径 | 云盘路径 | 字节 | SHA-256 前 12 位 |
+|---|---|---:|---|
+| `04_Zone_Modeling\T06\Project_Building_Zone_T06_v01.blend` | `02_分区检查点\Project_Building_Zone_T06_v01.blend` | 214450910 | `53d4c11310f0` |
+| `04_Zone_Modeling\T01\Project_Building_Zone_T01_v01.blend` | `02_分区检查点\Project_Building_Zone_T01_v01.blend` | 215165457 | `7f1ec78986fc` |
+| `04_Zone_Modeling\T01\Project_Building_Zone_T01_v02.blend` | `02_分区检查点\Project_Building_Zone_T01_v02.blend` | 215240782 | `34a7d471567d` |
+| `04_Zone_Modeling\T01\Project_Building_Zone_T01_v03.blend` | `02_分区检查点\Project_Building_Zone_T01_v03.blend` | 215223104 | `3e53c2cedeab` |
+| `04_Zone_Modeling\T05\Project_Building_Zone_T05_v01.blend` | `02_分区检查点\Project_Building_Zone_T05_v01.blend` | 216825997 | `0b55fe061f8e` |
+| `04_Zone_Modeling\T05\Project_Building_Zone_T05_v02.blend` | `02_分区检查点\Project_Building_Zone_T05_v02.blend` | 216714070 | `43019fcba34d` |
+| `04_Zone_Modeling\C04\Project_Building_Zone_C04_v01.blend` | `02_分区检查点\Project_Building_Zone_C04_v01.blend` | 217197331 | `2cc497c6ede8` |
+| `04_Zone_Modeling\T04\Project_Building_Zone_T04_v01.blend` | `02_分区检查点\Project_Building_Zone_T04_v01.blend` | 217938149 | `0a382e5f672f` |
+| `04_Zone_Modeling\T03\Project_Building_Zone_T03_v01.blend` | `02_分区检查点\Project_Building_Zone_T03_v01.blend` | 218580294 | `09b13a38a6f1` |
+| `04_Zone_Modeling\T02\Project_Building_Zone_T02_v01.blend` | `02_分区检查点\Project_Building_Zone_T02_v01.blend` | 219192361 | `55891df912ba` |
+
+`T04 v02` 仍留本地，等 F01 确认后再决定是否外置。
+
+## 03_阶段成果
+
+| 原本地路径 | 云盘路径 | 字节 | SHA-256 前 12 位 |
+|---|---|---:|---|
+| `01_Building_Analysis\Campus_Survey.blend` | `03_阶段成果\Campus_Survey.blend` | 212673548 | `a1587e2ac8ea` |
+| `02_Architecture_Bible\Design_Reference.blend` | `03_阶段成果\Design_Reference.blend` | 212718990 | `b2374994eac8` |
+| `03_Main_Structure\Main_Structure.blend` | `03_阶段成果\Main_Structure.blend` | 213599656 | `72c86f44d389` |
+| `03_Main_Structure\Working.blend` | `03_阶段成果\Working.blend` | 212719171 | `195dcd07d027` |
+| `03_Main_Structure\Backup\Checkpoints\Core.blend` | `03_阶段成果\Checkpoints\Core.blend` | 213010468 | `6f3789bee46c` |
+| `03_Main_Structure\Backup\Checkpoints\Public.blend` | `03_阶段成果\Checkpoints\Public.blend` | 213099238 | `14c14cb460a4` |
+| `03_Main_Structure\Backup\Checkpoints\South.blend` | `03_阶段成果\Checkpoints\South.blend` | 213376219 | `44812a3e2d8c` |
+| `03_Main_Structure\Backup\Checkpoints\Assembly.blend` | `03_阶段成果\Checkpoints\Assembly.blend` | 213637835 | `eb91d8231705` |
+| `03_Main_Structure\Backup\Checkpoints\Review.blend` | `03_阶段成果\Checkpoints\Review.blend` | 213585499 | `dcf81541cd5e` |
+
+## 已删除的本地重复拷贝
+
+这些文件与上表某份正本哈希相同，云盘只保留一份正本。
+
+| 已删除本地路径 | 对应正本 |
+|---|---|
+| `04_Zone_Modeling\T04\Backup\V02\02_收口.blend` | 本地 `T04 v02` |
+| `04_Zone_Modeling\T02\Backup\01_装配.blend` | `T02 v01` |
+| `04_Zone_Modeling\T04\Backup\V02\T02_v01.blend` | `T02 v01` |
+| `04_Zone_Modeling\T03\Backup\01_装配.blend` | `T03 v01` |
+| `04_Zone_Modeling\T02\Backup\T03_v01.blend` | `T03 v01` |
+| `04_Zone_Modeling\T03\Backup\T04_v01.blend` | `T04 v01` |
+| `04_Zone_Modeling\T04\Backup\02_收口.blend` | `T04 v01` |
+| `04_Zone_Modeling\C04\Backup\05_栏座修订.blend` | `C04 v01` |
+| `04_Zone_Modeling\T04\Backup\C04_v01.blend` | `C04 v01` |
+| `04_Zone_Modeling\T05\Backup\05_桥檐与端口.blend` | `T05 v01` |
+| `04_Zone_Modeling\T05\Backup\V02\Project_Building_Zone_T05_v01.blend` | `T05 v01` |
+| `04_Zone_Modeling\C04\Backup\T05_v02.blend` | `T05 v02` |
+| `04_Zone_Modeling\T05\Backup\V02\03_檐底与接缝.blend` | `T05 v02` |
+| `04_Zone_Modeling\T05\Backup\T01_v03.blend` | `T01 v03` |
+| `04_Zone_Modeling\T01\Backup\T06_真实校园建筑项目.blend` | `T06 v01` |
+| `04_Zone_Modeling\T06\Backup\03_真实校园建筑项目.blend` | `Main_Structure.blend` |
+| `03_Main_Structure\Backup\02_真实校园建筑项目.blend` | `Design_Reference.blend` |
+
+`04_Zone_Modeling\F01\Backup\06_完稿.blend` 与根工程相同，F01 确认前未删。
+
+## 未做
+
+- 第五批 Evidence 过程图未上传。
+- 先前误传到云盘“计算机”里的 `04_Zone_Modeling` 备份仍留在云端，未删。
