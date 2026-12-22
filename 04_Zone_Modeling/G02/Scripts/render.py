@@ -15,6 +15,14 @@ if prefix in ['原','校']:
  saved_prefix=prefix
  exec((p/'Scripts/views.py').read_text('utf-8-sig'))
  prefix=saved_prefix
+if any(int(q)>36 for q in ids):
+ # 四个补拍镜头仅用于近景复查，独立文件仍保有 36 个原机位。
+ saved_prefix=prefix
+ cams=bpy.data.collections[Z+' · 联检']
+ exec((p/'Scripts/views.py').read_text('utf-8-sig').split('cam(1,')[0])
+ exec((p/'Scripts/details.py').read_text('utf-8-sig'))
+ prefix=saved_prefix
+ bpy.context.view_layer.update()
 s.render.resolution_percentage=int(scale)
 s.render.image_settings.file_format='PNG'
 s.render.image_settings.color_mode='RGB'
@@ -50,7 +58,7 @@ def material(c):
  if c in ('枣木','岩','柏','花叶','格栅','草','树皮','紫叶','冬青','黄杨','暖木','橡木','深木','赤木','棕木'):
     geo=nd.new('ShaderNodeNewGeometry')
     wood=c.endswith('木') or c=='格栅'
-    mix=nd.new('ShaderNodeMixRGB');mix.blend_type='MULTIPLY';mix.inputs[0].default_value=.67 if wood else .32 if c=='岩' else .86
+    mix=nd.new('ShaderNodeMixRGB');mix.blend_type='MULTIPLY';mix.inputs[0].default_value=.67 if wood else .088 if c=='岩' else .86
     link(nd.new('ShaderNodeObjectInfo').outputs['Color'],mix.inputs[1])
     uv=nd.new('ShaderNodeVectorMath');uv.operation='MULTIPLY';uv.inputs[1].default_value=(6,.89,5) if wood else (1,1,1)
     link(geo.outputs['Position'],uv.inputs[0])
@@ -67,12 +75,13 @@ def material(c):
             link(ramp.outputs[0],bump.inputs['Height']);link(bump.outputs[0],pr.inputs['Normal'])
             mx=nd.new('ShaderNodeMixRGB');mx.blend_type='MULTIPLY';mx.inputs[0].default_value=.32 if wood else .39 if c=='岩' else .64
             link(mix.outputs[0],mx.inputs[1]);link(ramp.outputs[0],mx.inputs[2]);link(mx.outputs[0],pr.inputs[0])
- if c in ('光','灯带'):
+ if c in ('光','灯带','球灯'):
     pr.inputs['Emission Color'].default_value=(1,.927,.735,1);pr.inputs['Emission Strength'].default_value=2.6
- if c in ('窗','玻','天','清','雾玻'):
+ if c in ('窗','玻','天','清','雾玻','幕玻'):
     f=nd.new('ShaderNodeFresnel');f.inputs[0].default_value=1.74 if c=="窗" else (1.84 if c=="雾玻" else 1.51)
     tr=nd.new('ShaderNodeBsdfTransparent');tr.inputs[0].default_value=(.944,.977,.97,1) if c!='窗' else (.925,.973,.981,1) if c!="清" else (.921,.973,.987,1)
     if c=='雾玻':tr.inputs[0].default_value=(.532,.664,.739,1)
+    if c=='幕玻':tr.inputs[0].default_value=(.434,.524,.52,1)
     if c=='清':tr.inputs[0].default_value=(.822,.88,.921,1)
     gl=nd.new('ShaderNodeBsdfAnisotropic');gl.inputs['Roughness'].default_value=.067
     geo=nd.new('ShaderNodeNewGeometry')
@@ -125,22 +134,47 @@ if int(samples):
         if c not in mats:mats[c]=material(c)
         o.data.materials.append(mats[c])
 
+ if prefix!='原':
+    exec((p/'Scripts/foliar.py').read_text('utf-8-sig'))
+    if '36' in ids:
+        assert len(ids)==1
+        for ma in mlist[:5]:
+            for node in ma.node_tree.nodes:
+                if node.type in {'BSDF_PRINCIPLED','BSDF_TRANSLUCENT'}:
+                    c0=node.inputs[0].default_value
+                    node.inputs[0].default_value=(c0[0]*1.58,c0[1]*.91,c0[2]*.93,1.)
+        for x,y,z in pl['灯']:
+            hi=z>1
+            light0=bpy.data.lights.new('庭灯试光','POINT' if hi else 'SPOT')
+            lamp=bpy.data.objects.new('树池灯试光',light0);s.collection.objects.link(lamp)
+            light0.color=(1,.488,.16);light0.energy=373 if hi else 2450;light0.shadow_soft_size=.151
+            lamp.location=(x,y,z-.91 if hi else z+.086)
+            if not hi:
+                light0.spot_size=math.radians(61)
+                center=min(pl['树池'],key=lambda k:math.hypot(x-k[0],y-k[1]))
+                lamp.rotation_euler=Vector((center[0]-x,center[1]-y,4.11)).to_track_quat('-Z','Y').to_euler()
+        for x,y,side in pl['亭']:area(x,y,3.35,(1,.739,.477),159,3)
+        for y in [30,37.5,44.53,51.5,59]:
+            area(-62.25,y,12,(1,.724,.475),91,3.6)
+        for x in [-54.45,-46.5,-39]:
+            for y in [40,44.53,49.1]:area(x,y,5.21,(1,.813,.663),189,3)
 for i in sorted(map(int,ids),key=lambda x:x in [11,12,13,14,15,16,17,29,30,32,33]):
  camera=next(o for o in s.objects if o.name.startswith(code+'%02d_'%i))
  s.camera=camera
  for ob in s.objects:
     if ob.type=='MESH' and ob.get('版本'):
+        if int(samples) and (ob.name.startswith('G02_PL_') and '枝叶' in ob.name or ob.name.startswith('G02_GD_灌丛')):continue
         if ob.hide_render!=bool(camera['隔离'] and (ob.get('区域')!=Z or ob.get('版本')!='04.G02.1')):ob.hide_render=not ob.hide_render
  if int(samples):
-    back=not is1 and i in [1,2,4,5,6,9,10,18,22]
-    s.view_settings.exposure=(.31 if (is1 and i in [7,8,20,21,22] or not is1) else .075) if i!=36 else 1.18
-    sun.rotation_euler=Vector((.89,-.58,-.91) if back else (-.71,.88,-1.05)).to_track_quat('-Z','Y').to_euler()
+    back=not is1 and i in [1,2,4,5,8,9,18,22,23,25,28,34,35]
+    s.view_settings.exposure=-.017 if i!=36 else .88
+    sun.rotation_euler=Vector((.89,-.58,-.91) if back else (-.72,.741,-1.13)).to_track_quat('-Z','Y').to_euler()
     bg.inputs[0].default_value=(.56,.74,1.,1.) if i!=36 else (.22,.366,.75,1)
-    bg.inputs[1].default_value=.94 if i!=36 else .32
-    light.energy=4.06 if i!=36 else .42
-    ramp.color_ramp.elements[0].color=(.74,.85,1.,1.) if i!=36 else (.44,.283,.215,1.)
+    bg.inputs[1].default_value=.94 if i!=36 else .163
+    light.energy=4.06 if i!=36 else .021
+    ramp.color_ramp.elements[0].color=(.74,.85,1.,1.) if i!=36 else (.157,.19,.315,1.)
     ramp.color_ramp.elements[1].color=(.148,.318,.666,1.) if i!=36 else (.039,.079,.197,1.)
-    sky.inputs[1].default_value=1.41 if i!=36 else .48
+    sky.inputs[1].default_value=1.41 if i!=36 else .117
 
     light.color=(1,.617,.367) if i==36 else (1,.913,.784)
  else:

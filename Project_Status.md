@@ -1,17 +1,64 @@
 # 学校建筑现实化项目进度
 
-第四阶段已确认十二个区域，包括 L01 与 L02。本轮只处理 G02 轴线前庭。
+## S05 端塔 · 进行中
 
-## G02 · 过程节点
+用户授权本次在三翼交付后自行接续一处，按建议建 S05。S01–S04 均保留待确认状态。开工版本见 [S03 v01](04_Zone_Modeling/S05/Backup/S03_v01.blend)。
 
-[G02  01_铺装与树阵定位](04_Zone_Modeling/G02/Backup/01_铺装与树阵定位.blend) 已保存。用地控制板和 T07 底托未变，尚在复核与出图。
+已保存 [S05 01_双口与四跑](04_Zone_Modeling/S05/Backup/01_双口与四跑.blend)。本次装配以 S03 v01 为基础，尚待核验，交付后接续 H01。
 
-[开工前两馆工程](04_Zone_Modeling/G02/Backup/L02_v01.blend)
-
-## L01、L02 已确认归档
+## 开工前交接
 
 
-[主工程，已合并两区](真实校园建筑项目.blend) · [两馆平面](04_Zone_Modeling/L02/Evidence/两馆平面.jpg) · [东西合剖与接口](04_Zone_Modeling/L02/Evidence/两馆接口.jpg) · [主工程回测](04_Zone_Modeling/L02/Evidence/regression.json)
+第四阶段已完成 17 / 32 区，其中 13 区已确认，4 区待确认。其余 15 区尚未开始分区建模。2026-12-22 更新。
+
+## 当前交接 · 躬耕楼①②③
+
+[校园主工程](真实校园建筑项目.blend) · [三翼累计版](04_Zone_Modeling/S03/Project_Building_Zone_S03_v01.blend) · [开工前 S04 v02](04_Zone_Modeling/S01/Backup/S04_v02.blend) · [合看鸟瞰](04_Zone_Modeling/S03/Preview/26_南组鸟瞰.png)
+
+![三翼总览](04_Zone_Modeling/S03/Evidence/三翼总览.jpg)
+
+| 分区 | 独立检查点 | 审阅 | 重开测线 |
+|---|---|---|---:|
+|S01 躬耕楼①|[955 件](04_Zone_Modeling/S01/Project_Building_Zone_S01_v01.blend)|[分区报告](04_Zone_Modeling/S01/S01_Progress_Report.md) · [照片对读](04_Zone_Modeling/S01/Evidence/照片对读.jpg) · [双梯剖切](04_Zone_Modeling/S01/Evidence/双梯与分间.jpg) · [24 张](04_Zone_Modeling/S01/Evidence/审阅索引.jpg)|6,338|
+|S02 躬耕楼②|[907 件](04_Zone_Modeling/S02/Project_Building_Zone_S02_v01.blend)|[分区报告](04_Zone_Modeling/S02/S02_Progress_Report.md) · [照片对读](04_Zone_Modeling/S02/Evidence/照片对读.jpg) · [双梯剖切](04_Zone_Modeling/S02/Evidence/双梯与分间.jpg) · [25 张](04_Zone_Modeling/S02/Evidence/审阅索引.jpg)|6,079|
+|S03 躬耕楼③|[903 件](04_Zone_Modeling/S03/Project_Building_Zone_S03_v01.blend)|[分区报告](04_Zone_Modeling/S03/S03_Progress_Report.md) · [照片对读](04_Zone_Modeling/S03/Evidence/照片对读.jpg) · [双梯剖切](04_Zone_Modeling/S03/Evidence/双梯与分间.jpg) · [27 张](04_Zone_Modeling/S03/Evidence/审阅索引.jpg)|6,076|
+
+- 用户确认按原始模型制作东西两端双梯、两大室和小隔间。三栋分设可替换的“躬耕楼”①②③题字。沿街有四层端廊开口、通风方孔与错坡山墙，内院侧采用深窗、格片和挑台菱网。五层走廊接既有 S04。
+- ①低位入口只做到原板洞口范围，卷帘和缓坡为推定。②短翼首层南门内退。③东南角格栅转折、短檐后收。背面开窗、用途和不可见结构仍待实测。只在预览进程中试光，不含正式材质与地下空间。
+- 纠正白框与折廊腰带相交、首层门垛与吊顶相交、挑台收边、泛水、横肋方向和被门扇挡住的相机。合看层「南三翼 · 合看」含 2,765 件，三栋各有独立检查层。76 张预览。三栋外 20,802 个对象指纹及原隔离层网格清单未改变。
+- [累计工程回测](04_Zone_Modeling/S03/Evidence/checkreg.json) 113,987 项通过，含本轮 18,493 条。另核 151,504 条行走与临边测线、31,800 对候选相交，不计入前数。SHA-256 为 `f3f3d8114f8d577c07730c05069f7b46274ef68c0ac0863213d0098d8ea71792`，主工程与 S03 独立版一致。
+- 三栋待确认。G02 已确认，S04 原待确认状态保留。建议接续 S05 端塔，核实与折廊末段的两个入口。等待用户确认后再开始。
+
+## 上一交接 · S04 南折廊 v02
+
+[当时工程](04_Zone_Modeling/S01/Backup/S04_v02.blend) · [独立检查点](04_Zone_Modeling/S04/Project_Building_Zone_S04_v02.blend) · [报告](04_Zone_Modeling/S04/S04_Progress_Report.md) · [开工前 G02](04_Zone_Modeling/S04/Backup/G02_v01.blend) · [实测汇总](04_Zone_Modeling/S04/Evidence/checks.json)
+
+![南折廊](04_Zone_Modeling/S04/Evidence/南折廊总览.jpg)
+
+[36 张预览](04_Zone_Modeling/S04/Evidence/审阅索引.jpg) · [实景对读](04_Zone_Modeling/S04/Evidence/实景对读.jpg) · [车口定位](04_Zone_Modeling/S04/Evidence/车口定位.jpg) · [车口与短梯](04_Zone_Modeling/S04/Evidence/车口与短梯.jpg) · [三翼与端塔](04_Zone_Modeling/S04/Evidence/三翼与端塔.jpg) · [转角复查](04_Zone_Modeling/S04/Evidence/转角复查.jpg) · [单区六面](04_Zone_Modeling/S04/Evidence/单区六面.jpg)
+
+- 五层通廊北接 T01，斜段接 S01 至 S03，末端接 S05 双口。首层架空，二至五层木色竖栅与白腰带连续绕转角。单区视图层「S04 · 单区检查」共 1,140 件网格对象，保留三至五层原主板和原顶板。
+- 按原模型低位过车带和二层抬高段的共同中线，桥中心从 Y = −35.770 米调至 −31.755 米，向 T01 移动 4.015 米。桥面 5.18 米，标线顶至桥底最低 4.586 米。车口的现实位置与具体尺寸待核。P055 对应体育馆侧格栅，P056 作为疑似车口的折梁形态参考。
+- 修正梁柱和塔墙相交、灯盒支承、平台宽度、吊顶收口及桥底格片方向。v02 补齐临空转角和接墙端部，另修踢脚交叠。区外 19,842 个对象指纹与原 14 个隔离层网格名单未变。主工程与独立版 SHA-256 同为 `c69606fb5b666f2430fce52815f458e89799e8c2fcf6a3e79a4982ef76087011`。
+- [主工程回测](04_Zone_Modeling/S04/Evidence/regression.json) 95,494 项通过，含本区 20,586 条。另测[步行和净高](04_Zone_Modeling/S04/Evidence/walk.json) 87,172 条及[临空边](04_Zone_Modeling/S04/Evidence/edge_root.json) 53,400 点。仅预览使用临时材质和试光，细部找坡、管网和衔接道路环境未深化。
+- S04 待确认。后续依用户指定接续 S01、S02、S03，见页首。
+
+## G02 已确认归档
+
+[确认时的主工程](04_Zone_Modeling/S04/Backup/G02_v01.blend) · [独立检查点](04_Zone_Modeling/G02/Project_Building_Zone_G02_v01.blend) · [分区报告](04_Zone_Modeling/G02/G02_Progress_Report.md) · [开工前 L02](04_Zone_Modeling/G02/Backup/L02_v01.blend) · [检查汇总](04_Zone_Modeling/G02/Evidence/checks.json)
+
+![轴线前庭](04_Zone_Modeling/G02/Evidence/前庭总览.jpg)
+
+[40 张预览](04_Zone_Modeling/G02/Evidence/审阅索引.jpg) · [现场对照](04_Zone_Modeling/G02/Evidence/实景对读.jpg) · [步行和夜景](04_Zone_Modeling/G02/Evidence/步行与日夜.jpg) · [构造近景](04_Zone_Modeling/G02/Evidence/构造近景.jpg) · [前后对照](04_Zone_Modeling/G02/Evidence/建模前后.jpg)
+
+- 斜铺从 G01 门后转到 L01 与 T06 之间，中轴留空 12 m。完成 16 座树池、24 根景柱、双亭、4 组展窗、7 处种植岛、星带花槽与沟篦，向北预留 C01 转向。4 件原场地构件原位保留。
+- 重开主工程和独立版。根文件与独立版 SHA-256 同为 `5c2bb5becceb25af6ab8b1e24176a05203b6d2107e7b623f4e6f659e14c6b5c7`。新增 1,157 个网格对象，按「G02 · 单区检查」隔离。修正亭扣、雨管、北园树杈及 T07 可见性。区外 18,660 个对象的指纹无变动，13 个既有隔离层网格集合不变。
+- [全区回测](04_Zone_Modeling/G02/Evidence/regression.json) 74,908 项通过，其中本区 16,518 条，另有 [9,416 条步行测线](04_Zone_Modeling/G02/Evidence/walk.json)通过。对比独立版，主工程工作台复渲有 20 个像素差异，中心射线落在 T05 背景，详见[差异记录](04_Zone_Modeling/G02/Evidence/reopen_pixels.json)。
+- 题字与挂幅位置、绿化和亭顶细节为推定，展窗内容占位，临时试光、细叶与材质仅供观察。用户已确认 G02，本次已接续 S04。
+
+## L01、L02 立春图书馆 v01 确认归档
+
+[确认时的主工程](04_Zone_Modeling/G02/Backup/L02_v01.blend) · [两馆平面](04_Zone_Modeling/L02/Evidence/两馆平面.jpg) · [东西合剖与接口](04_Zone_Modeling/L02/Evidence/两馆接口.jpg) · [主工程回测](04_Zone_Modeling/L02/Evidence/regression.json)
 
 ![立春图书馆](04_Zone_Modeling/L02/Evidence/两馆总览.jpg)
 
@@ -20,10 +67,10 @@
 | L01 v01 东馆 | 四层阅览、宽弧与馆名、退进玻璃、折檐和三面木色竖栅。修补挑空柱、梯井及灯槽，北端接 C01。816 件网格对象，3,352 项区内检查通过。 | [独立检查点](04_Zone_Modeling/L01/Project_Building_Zone_L01_v01.blend) · [报告](04_Zone_Modeling/L01/L01_Progress_Report.md) · [24 张预览](04_Zone_Modeling/L01/Evidence/审阅索引.jpg) · [实景对读](04_Zone_Modeling/L01/Evidence/实景对读.jpg) · [检查](04_Zone_Modeling/L01/Evidence/checks.json) |
 | L02 v01 西厅 | 保留下沉厅、台口及阶梯基座。补两翼夹层、梯、低屋面与折角门窗。修复高窗越界、座椅与墙面、护栏与饰面交叠。455 件网格对象，3,039 项区内检查通过。 | [独立检查点，含东馆](04_Zone_Modeling/L02/Project_Building_Zone_L02_v01.blend) · [报告](04_Zone_Modeling/L02/L02_Progress_Report.md) · [24 张预览](04_Zone_Modeling/L02/Evidence/审阅索引.jpg) · [西厅内景](04_Zone_Modeling/L02/Evidence/西厅内景.jpg) · [检查](04_Zone_Modeling/L02/Evidence/checks.json) |
 
-- L01 独立版记录东馆完成时的状态。L02 与根工程字节相同，SHA-256 为 `3d1092baa6eac8e4c598c382ad14a5df06f477a92dd2cefb45e5faa4247ab6a3`。两馆共 1,271 个网格对象。切换「立春图书馆 · 两区合看」或任一单区检查视图层。共享西墙和门归 L01，低厅楼面、侧梯及夹层归 L02。
-- 两区均从已保存文件重开。根工程复测主体和已建分区 58,390 项通过，默认工作台视角与独立版复渲 RGB 一致。分步保存时分别核对 17,357 和 18,185 个区外对象，无异常。原始导出三份文件哈希未变。脚本共用 [L01/Scripts](04_Zone_Modeling/L01/Scripts/)。
+- L01 独立版记录东馆完成时的状态。L02 与确认时的根工程字节相同，SHA-256 为 `3d1092baa6eac8e4c598c382ad14a5df06f477a92dd2cefb45e5faa4247ab6a3`。两馆共 1,271 个网格对象。切换「立春图书馆 · 两区合看」或任一单区检查视图层。共享西墙和门归 L01，低厅楼面、侧梯及夹层归 L02。
+- 两区均从已保存文件重开。当时根工程复测主体和已建分区 58,390 项通过，默认工作台视角与独立版复渲 RGB 一致。分步保存时分别核对 17,357 和 18,185 个区外对象，无异常。原始导出三份文件哈希未变。脚本共用 [L01/Scripts](04_Zone_Modeling/L01/Scripts/)。
 - 西厅暂按报告空间试排 9 排 252 席，功能和容量待核。两馆背立面、门厅内装、文字笔形和设备按现有证据推定。预览使用试光和临时材质。正式材质、UV 与环境未开始。
-- 暂停等待用户确认。建议下一分区为 **G02 轴线前庭**，未开工。先核 G01 门后铺装、L01 大阶与南坡落口、T06 西门前及 C01 北端关系，勿覆盖原构件。
+- 用户已确认 L01、L02，并指定 G02。
 
 ## G01 v01 确认归档
 
@@ -35,7 +82,7 @@
 
 - 依 P013、016、017、019、104 保留原门柱、后阶和斜街轴线，修建两翼折墙、内退玻璃与门卫室、前后门楣及底肋。街面金字“浙江省杭州第二中学余杭学校”和左侧景石“余杭第一中学”分别建模。题壁、铺石、伸缩门和球墩木箱归 G01。
 - G01 · 单区检查含 617 件网格。修复折墙穿肋、窗边退化面、题板挂接、门扇底脚等。6,827 项本区测量通过，含既有区共 51,999 项通过。[主工程回测](04_Zone_Modeling/G01/Evidence/regression.json)与独立工程一致，区外 16,751 个对象无变化。主工程 SHA-256 为 `3df6fbbe878a3bc52e7559cf4403ec9f226090eab3918ea255f85af20b8562c5`。
-- G02 未建。前庭接入时参考[门口清单](04_Zone_Modeling/G01/Evidence/parts.json)，避免重复铺面。保留 T07 井孔及底托接口。题字笔迹、室内布置、屋顶排水和门前尺寸按照片推定，正式材质及周边环境留待后续。
+- 此处记录 G01 交接时的状态。G02 已在 v01 接入，参考[门口清单](04_Zone_Modeling/G01/Evidence/parts.json)，避免重复铺面。保留 T07 井孔及底托接口。题字笔迹、室内布置、屋顶排水和门前尺寸按照片推定，正式材质及周边环境留待后续。
 - 用户已确认 G01，随后指定 L01、L02。
 
 ## T07 确认归档 · v01
@@ -47,7 +94,7 @@
 [实景对照](04_Zone_Modeling/T07/Evidence/实景对读.jpg) · [建模前后](04_Zone_Modeling/T07/Evidence/建模前后.jpg) · [南院双剖](04_Zone_Modeling/T07/Evidence/南院下行梯.jpg) · [九口实测](04_Zone_Modeling/T07/Evidence/九口实测.jpg)
 
 - 用户确认南院按原模型做钢玻璃雨棚、弧形格栅与地下折返梯。中院依 P029 做分段草坪、坐沿、长条铺石和百叶小品。北院只建一处格栅架、坐凳、汀步，环路接回三处入口。
-- T07 · 单区检查含 557 个网格对象。保留原有九处踏步。除本区外，仅在 G02 名下的全校共用底托按梯井外轮廓开孔，洞外轮廓不变。后续重新装配时须采用[接口清单](04_Zone_Modeling/T07/Evidence/interface.json)。原 G02 前庭仍未建模。
+- T07 · 单区检查含 557 个网格对象。保留原有九处踏步。除本区外，仅在 G02 名下的全校共用底托按梯井外轮廓开孔，洞外轮廓不变。后续重新装配时须采用[接口清单](04_Zone_Modeling/T07/Evidence/interface.json)。T07 确认时前庭尚未建模，现已接入并保留孔口。
 - 单区复核 11,588 项，含既有区域共 45,172 项通过。工程与检查点 SHA-256 均为 `422e5634dd93fbad4cd9424754fcfc56d7bad94e17d0c31cb2f7fde2075c4b2e`。重开后默认视角 RGB 像素完全一致。见[根工程回测](04_Zone_Modeling/T07/Evidence/regression.json)。
 - 三院已确认，随后按用户指定接续 G01 临街主门。
 
@@ -178,12 +225,12 @@
 |组团|顺序|先后理由|
 |---|---|---|
 |教学与运动接口|T06 已确认 → T01 已确认 → T05 v02 已确认 → C04 v01 已确认 → T04 v02、T03 v01、T02 v01 已确认 → F01 v01 已确认 → T07 v01 已确认|沿 C04 三处接口接看台，再核三院|
-|前庭及公共建筑|G01 已确认 → L01、L02 待确认 → G02|先核对景与两馆高差，再定前庭|
-|南翼|S04 → S01 → S02 → S03 → S05 → H01|以折廊和车道为基准，再依次接翼楼、塔体和场馆|
+|前庭及公共建筑|G01、L01、L02 已确认 → G02 已确认|门后、两馆和教学阶前接口已核|
+|南翼|S04 v02、S01 至 S03 v01 待确认 → S05 → H01|以折廊和车道为基准，再依次接翼楼、塔体和场馆|
 |生活与低廊|R01 → C02 → D01 → D02 → D04 → D03 → D05 → C03 → C01 → C05|先核餐厅和样栋，再处理短翼、楼群及低廊|
 |室外运动|F02 → F03 → F04|以看台及既有建筑边界核对运动场地|
 
-教学区四翼、东西廊、跨路平台、看台和三院已确认。G01 临街主门已确认，L01、L02 待确认，建议下一分区为 G02 轴线前庭。
+教学区四翼、东西廊、跨路平台、看台和三院已确认。G01、L01、L02 和 G02 已确认。S04 南折廊 v02 与 S01、S02、S03 v01 待确认。下一建议为 S05 端塔。
 
 ---
 

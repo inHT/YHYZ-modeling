@@ -53,6 +53,8 @@ for q,f,z,part,c,solids in parts['parts']:
  if sig not in cache:
     m=bpy.data.meshes.new(nm+'·04');m.from_pydata(u.tolist(),[],ff);m.update()
     assert not m.validate(verbose=True),nm
+    if f=='PL' or (f=='GD' and '灌丛' in part) or f=='FL':
+        for poly in m.polygons:poly.use_smooth=len(poly.vertices)==4
     bm=bmesh.new();bm.from_mesh(m)
     assert all(ed.is_contiguous and ed.is_manifold for ed in bm.edges),nm
     assert bm.calc_volume(signed=True)>0,nm
@@ -77,9 +79,16 @@ def layer(n,zones):
  assert its==want,(len(its),len(want),sorted(want-its)[:4],sorted(its-want)[:4])
  print(n,len(its))
 for old in s.view_layers:
+ if old.name!='ViewLayer':
+    old.layer_collection.children[site.name].children[base.name].exclude=True
  if old.name.endswith('单区检查'):old.layer_collection.children['10_VIEWS · 审查机位'].children[cams.name].exclude=True
 layer(Z+' · 单区检查',[Z])
 
+before_layers=rd(w/'L02/Evidence/verified.json')['图层']
+for checklayer in s.view_layers:
+ if checklayer.name in before_layers and checklayer.name!='ViewLayer':
+    checklayer.update()
+    assert sum(o.type=='MESH' for o in checklayer.objects)==before_layers[checklayer.name],checklayer.name
 s.render.filepath='//04_'+Z+'_';s.render.resolution_percentage=100
 bpy.context.preferences.filepaths.save_version=0
 bpy.ops.wm.save_as_mainfile(filepath=str(path),compress=True,relative_remap=False)

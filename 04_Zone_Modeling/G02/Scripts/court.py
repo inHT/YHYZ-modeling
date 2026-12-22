@@ -4,6 +4,9 @@ for j,(cx,cy) in enumerate(pool):
  nm='树座%02d'%(j+1)
  trim(nm+'基石',cx,cy,0,3.38,3.38,.111,'中石')
  prism(nm+'树土',pad(cx,cy,2.444,2.53)|pad(cx,cy,2.53,2.444),.111,.325,'棕')
+ lawn=pad(cx,cy,2.412,2.412)-Point(cx,cy).buffer(.317,quad_segs=12)
+ for sg in (-1,1):lawn=lawn-Point(cx+sg*.967,cy+sg*.967).buffer(.162,quad_segs=8)
+ prism(nm+'草皮',lawn,.325,.349,'草')
  for a0 in range(4):
     def bench():
         # 四角留小缝，悬挑石帽与硬木条在同一标高收边。

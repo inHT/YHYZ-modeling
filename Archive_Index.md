@@ -1,6 +1,6 @@
 # 云盘冷备份清单
 
-更新于 2026-12-21。第一至第四批已完成。同日补传 F01、T07、G01、L01、L02、G02 的新备份和检查点。第五批 Evidence 图未上传，仍留本地。本次只上传副本，本地 `.blend` 未删。
+更新于 2026-12-22。第一至第四批已完成。2026-12-21 补传至 G02 的 `01_铺装与树阵定位` 和 L02 检查点。同日晚间至 12-22 再补传 G02 后续节点、S04、S01、S02、S03 的过程备份与检查点，以及 S05 当前过程备份。第五批 Evidence 图未上传，仍留本地。同日晚间按用户要求，把云盘已核对过的 `04_Zone_Modeling` 本地 `.blend` 删除，共 67 个、14.30 GB。
 
 云盘位置：`G:\我的云端硬盘\YHYZ-modeling-archive\`  
 网页文件夹：`我的云端硬盘 / YHYZ-modeling-archive`
@@ -9,35 +9,16 @@
 
 ## 本地仍保留
 
-当前工作文件、已确认分区备份和开工备份都还在本机。云盘里是核对过的副本。
+当前工作文件还在本机。`04_Zone_Modeling` 里已上传的过程备份、开工备份和分区检查点已从本机删除，需要时按下面各表从云盘复制回原路径。S05 仍在进行，目前只有过程备份，没有独立检查点；该过程备份也已改存云盘。
 
 | 文件 | SHA-256 |
 |---|---|
-| `真实校园建筑项目.blend` | `3d1092baa6eac8e4c598c382ad14a5df06f477a92dd2cefb45e5faa4247ab6a3` |
-| `04_Zone_Modeling/L02/Project_Building_Zone_L02_v01.blend` 与 `L02/Backup/04_两馆完稿.blend` | 同上 |
-| `04_Zone_Modeling/G02/Backup/L02_v01.blend` | 同上 |
-| `04_Zone_Modeling/G02/Backup/01_铺装与树阵定位.blend` | `1eaffc80dbdc15989c2e71da4799a6399c8cd995687dfc1ae6990866ad54e736` |
-| `04_Zone_Modeling/L02/Backup/01_折角外墙.blend` 至 `03_联检.blend` | 本机过程备份 |
-| `04_Zone_Modeling/L01/Project_Building_Zone_L01_v01.blend` | `696f295e1aa2f56b39fde111849cfadddeb954568784db9c120f9f3012753793` |
-| `04_Zone_Modeling/L02/Backup/L01_v01.blend` 与 `L01/Backup/05_东馆完稿.blend` | 同上 |
-| `04_Zone_Modeling/L01/Backup/01_弧门与外框.blend` 至 `04_东馆精修.blend` | 本机过程备份 |
-| `04_Zone_Modeling/L01/Backup/G01_v01.blend` | `3df6fbbe878a3bc52e7559cf4403ec9f226090eab3918ea255f85af20b8562c5` |
-| `04_Zone_Modeling/G01/Project_Building_Zone_G01_v01.blend` | 同上 |
-| `04_Zone_Modeling/G01/Backup/03_门岗精修.blend` | 同上 |
-| `04_Zone_Modeling/G01/Backup/01_折翼门架.blend` 与 `02_全门.blend` | 本机过程备份 |
-| `04_Zone_Modeling/G01/Backup/T07_v01.blend` | `422e5634dd93fbad4cd9424754fcfc56d7bad94e17d0c31cb2f7fde2075c4b2e` |
-| `04_Zone_Modeling/T07/Project_Building_Zone_T07_v01.blend` | 同上 |
-| `04_Zone_Modeling/T07/Backup/04_三院精修.blend` | 同上 |
-| `04_Zone_Modeling/T07/Backup/01_中北院.blend` 至 `03_井口联接.blend` | 本机过程备份 |
-| `04_Zone_Modeling/T07/Backup/F01_v01.blend` | `35747a47bc9773718876abfd6f4eb8b9abebb045f32c5b9cdd5190d4d8fd19b5` |
-| `04_Zone_Modeling\F01\Project_Building_Zone_F01_v01.blend` | 同上 |
-| `04_Zone_Modeling\F01\Backup\06_完稿.blend` | 同上 |
-| `04_Zone_Modeling\T04\Project_Building_Zone_T04_v02.blend` | `5071835f44e4f727d0b6bcef4943b51372e9bbf73d7fedb094810790f2e24074` |
-| `04_Zone_Modeling\F01\Backup\T04_v02.blend` | 同上 |
-| `04_Zone_Modeling\F01\Backup\01_附房.blend` 至 `05_复核.blend` | F01 过程备份 |
-| 三份 `MC地图*.blend` | 原始参考 |
-| `02_Architecture_Bible\Backup\00_真实校园建筑项目.blend` | 0.16 MB |
+| `真实校园建筑项目.blend` | `f3f3d8114f8d577c07730c05069f7b46274ef68c0ac0863213d0098d8ea71792` |
+| 三份 `MC地图*.blend` | 原始参考，未外置 |
+| `02_Architecture_Bible\Backup\00_真实校园建筑项目.blend` | 0.16 MB，未外置 |
 | 脚本、报告、json、csv、md、Preview、Evidence、参考图、`.git` | 未外置 |
+
+删除前已重核：这 67 个本地文件的 SHA-256 与云盘副本一致，且 Drive 侧都有云端 ID。
 
 ## 01_过程备份
 
@@ -87,8 +68,29 @@
 | `04_Zone_Modeling\L02\Backup\03_联检.blend` | `01_过程备份\L02\03_联检.blend` | 228007345 | `36378e932416` |
 | `04_Zone_Modeling\L02\Backup\04_两馆完稿.blend` | `01_过程备份\L02\04_两馆完稿.blend` | 227976301 | `3d1092baa6ea` |
 | `04_Zone_Modeling\G02\Backup\01_铺装与树阵定位.blend` | `01_过程备份\G02\01_铺装与树阵定位.blend` | 229576826 | `1eaffc80dbdc` |
+| `04_Zone_Modeling\G02\Backup\02_双亭与雕塑.blend` | `01_过程备份\G02\02_双亭与雕塑.blend` | 230628469 | `355e1bd91e55` |
+| `04_Zone_Modeling\G02\Backup\03_树阵与绿岛.blend` | `01_过程备份\G02\03_树阵与绿岛.blend` | 232660445 | `240edfed98e2` |
+| `04_Zone_Modeling\G02\Backup\04_精修.blend` | `01_过程备份\G02\04_精修.blend` | 232659874 | `5c2bb5becceb` |
+| `04_Zone_Modeling\S04\Backup\01_梁板与车口.blend` | `01_过程备份\S04\01_梁板与车口.blend` | 232943826 | `804fd18be04e` |
+| `04_Zone_Modeling\S04\Backup\02_栏杆与竖栅.blend` | `01_过程备份\S04\02_栏杆与竖栅.blend` | 233492696 | `b756c346ee0a` |
+| `04_Zone_Modeling\S04\Backup\03_顶棚与屋面.blend` | `01_过程备份\S04\03_顶棚与屋面.blend` | 233842162 | `25a1c4610155` |
+| `04_Zone_Modeling\S04\Backup\04_平台及吊件.blend` | `01_过程备份\S04\04_平台及吊件.blend` | 233953766 | `401b55170f31` |
+| `04_Zone_Modeling\S04\Backup\05_完稿.blend` | `01_过程备份\S04\05_完稿.blend` | 233892011 | `639357c96753` |
+| `04_Zone_Modeling\S04\Backup\06_转角封边.blend` | `01_过程备份\S04\06_转角封边.blend` | 233770404 | `849f72d8363b` |
+| `04_Zone_Modeling\S04\Backup\07_收口复核.blend` | `01_过程备份\S04\07_收口复核.blend` | 233763656 | `c69606fb5b66` |
+| `04_Zone_Modeling\S01\Backup\01_板面与双梯.blend` | `01_过程备份\S01\01_板面与双梯.blend` | 233842744 | `95e79a618502` |
+| `04_Zone_Modeling\S01\Backup\02_主段和窗组.blend` | `01_过程备份\S01\02_主段和窗组.blend` | 234168181 | `5c6df008c1c2` |
+| `04_Zone_Modeling\S01\Backup\03_短翼错坡与字牌.blend` | `01_过程备份\S01\03_短翼错坡与字牌.blend` | 234800979 | `f97167fe1777` |
+| `04_Zone_Modeling\S01\Backup\04_檐口与山墙.blend` | `01_过程备份\S01\04_檐口与山墙.blend` | 234801262 | `37b1957c3a98` |
+| `04_Zone_Modeling\S01\Backup\05_机位复核.blend` | `01_过程备份\S01\05_机位复核.blend` | 234801227 | `6cdb95334884` |
+| `04_Zone_Modeling\S02\Backup\01_双梯短翼与退门.blend` | `01_过程备份\S02\01_双梯短翼与退门.blend` | 235722013 | `be45fe267365` |
+| `04_Zone_Modeling\S02\Backup\02_山墙收边复验.blend` | `01_过程备份\S02\02_山墙收边复验.blend` | 235726472 | `c75b72139239` |
+| `04_Zone_Modeling\S02\Backup\03_机位复核.blend` | `01_过程备份\S02\03_机位复核.blend` | 235719192 | `e6c9bff36be0` |
+| `04_Zone_Modeling\S03\Backup\01_双梯转角与末端.blend` | `01_过程备份\S03\01_双梯转角与末端.blend` | 236156832 | `cbad6a145d30` |
+| `04_Zone_Modeling\S03\Backup\02_机位复核.blend` | `01_过程备份\S03\02_机位复核.blend` | 236188697 | `f3f3d8114f8d` |
+| `04_Zone_Modeling\S05\Backup\01_双口与四跑.blend` | `01_过程备份\S05\01_双口与四跑.blend` | 236503814 | `9c1f8404f7ce` |
 
-下列开工备份与上一区完稿或检查点哈希相同，云盘不另存一份：
+下列开工备份与上一区完稿、过程节点或检查点哈希相同，云盘不另存一份：
 
 | 本地路径 | 对应正本 |
 |---|---|
@@ -98,6 +100,12 @@
 | `04_Zone_Modeling\L01\Backup\G01_v01.blend` | `G01 v01` |
 | `04_Zone_Modeling\L02\Backup\L01_v01.blend` | `L01 v01` |
 | `04_Zone_Modeling\G02\Backup\L02_v01.blend` | `L02 v01` |
+| `04_Zone_Modeling\S04\Backup\G02_v01.blend` | `G02 v01` |
+| `04_Zone_Modeling\S01\Backup\S04_v02.blend` | `S04 v02` |
+| `04_Zone_Modeling\S02\Backup\Project_Building_Zone_S01_v01.blend` | `S01` 的 `04_檐口与山墙`，不是后来的 `S01 v01` |
+| `04_Zone_Modeling\S03\Backup\Project_Building_Zone_S02_v01.blend` | `S02` 的 `02_山墙收边复验`，不是后来的 `S02 v01` |
+| `04_Zone_Modeling\S05\Backup\S03_v01.blend` | `S03 v01` |
+| `真实校园建筑项目.blend` | 当前与 `S03 v01` 相同，未另传根文件 |
 
 ## 02_分区检查点
 
@@ -119,8 +127,14 @@
 | `04_Zone_Modeling\G01\Project_Building_Zone_G01_v01.blend` | `02_分区检查点\Project_Building_Zone_G01_v01.blend` | 224808123 | `3df6fbbe878a` |
 | `04_Zone_Modeling\L01\Project_Building_Zone_L01_v01.blend` | `02_分区检查点\Project_Building_Zone_L01_v01.blend` | 227144080 | `696f295e1aa2` |
 | `04_Zone_Modeling\L02\Project_Building_Zone_L02_v01.blend` | `02_分区检查点\Project_Building_Zone_L02_v01.blend` | 227976301 | `3d1092baa6ea` |
+| `04_Zone_Modeling\G02\Project_Building_Zone_G02_v01.blend` | `02_分区检查点\Project_Building_Zone_G02_v01.blend` | 232659874 | `5c2bb5becceb` |
+| `04_Zone_Modeling\S04\Project_Building_Zone_S04_v01.blend` | `02_分区检查点\Project_Building_Zone_S04_v01.blend` | 233892011 | `639357c96753` |
+| `04_Zone_Modeling\S04\Project_Building_Zone_S04_v02.blend` | `02_分区检查点\Project_Building_Zone_S04_v02.blend` | 233763656 | `c69606fb5b66` |
+| `04_Zone_Modeling\S01\Project_Building_Zone_S01_v01.blend` | `02_分区检查点\Project_Building_Zone_S01_v01.blend` | 234801227 | `6cdb95334884` |
+| `04_Zone_Modeling\S02\Project_Building_Zone_S02_v01.blend` | `02_分区检查点\Project_Building_Zone_S02_v01.blend` | 235719192 | `e6c9bff36be0` |
+| `04_Zone_Modeling\S03\Project_Building_Zone_S03_v01.blend` | `02_分区检查点\Project_Building_Zone_S03_v01.blend` | 236188697 | `f3f3d8114f8d` |
 
-`T04 v02`、F01 及之后各区检查点仍留本地。G02 尚未确认，没有独立检查点。
+G02 已确认。S01 至 S04 仍待确认，检查点已按当前文件上传。S05 尚未形成独立检查点。
 
 ## 03_阶段成果
 
@@ -138,7 +152,7 @@
 
 ## 已删除的本地重复拷贝
 
-这些文件与上表某份正本哈希相同，云盘只保留一份正本。2026-12-21 补传时没有再删本地文件。
+这些文件与上表某份正本哈希相同，云盘只保留一份正本。2026-12-21 和 2026-12-22 白天补传时没有再删本地文件。当晚已把云盘核对过的 `04_Zone_Modeling` 本地 `.blend` 一并删除。
 
 | 已删除本地路径 | 对应正本 |
 |---|---|
@@ -164,4 +178,5 @@
 
 - 第五批 Evidence 过程图未上传。
 - 先前误传到云盘“计算机”里的 `04_Zone_Modeling` 备份仍留在云端，未删。
-- 本次未删除本地 `.blend`。
+- 三份 Minecraft 源文件和 `02_Architecture_Bible\Backup\00_真实校园建筑项目.blend` 未上传，仍留本地。
+- S05 独立检查点尚未生成，因此未上传。
